@@ -1,0 +1,154 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0k70hjlo--8kd.js"
+3:I[6606,["$2"],"default"]
+4:I[42776,["$2"],"default"]
+:HL["/_next/static/chunks/1mi5kzzozsv76.css","style"]
+5:T832,{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.inkiva.net/#organization","name":"Bulls1986","url":"https://github.com/Bulls1986","logo":"https://www.inkiva.net/assets/inkiva-logo.svg","sameAs":["https://github.com/Bulls1986/Inkiva"]},{"@type":"WebSite","@id":"https://www.inkiva.net/#website","url":"https://www.inkiva.net/","name":"Inkiva · 墨映","alternateName":["Inkiva","墨映","Inkiva Markdown Editor"],"description":"Inkiva (墨映) is a free, open-source WYSIWYG Markdown desktop editor for Windows and macOS. Edit ordinary CommonMark/GFM files in place, with local navigation, history and recovery.","inLanguage":["en-US","zh-CN"],"publisher":{"@id":"https://www.inkiva.net/#organization"}},{"@type":"SoftwareApplication","@id":"https://www.inkiva.net/#software","name":"Inkiva Markdown Editor","alternateName":["Inkiva","Inkiva · 墨映","墨映 Markdown 编辑器"],"applicationCategory":"DeveloperApplication","operatingSystem":"Windows 10 or 11 x64, macOS Intel, macOS Apple silicon","description":"Inkiva (墨映) is a free, open-source WYSIWYG Markdown desktop editor for Windows and macOS. Edit ordinary CommonMark/GFM files in place, with local navigation, history and recovery.","url":"https://www.inkiva.net/","image":"https://www.inkiva.net/assets/inkiva-og.png","license":"https://github.com/Bulls1986/Inkiva/blob/develop/LICENSE","author":{"@id":"https://www.inkiva.net/#organization"},"publisher":{"@id":"https://www.inkiva.net/#organization"},"offers":{"@type":"Offer","price":"0","priceCurrency":"USD","url":"https://github.com/Bulls1986/Inkiva/releases"},"downloadUrl":"https://github.com/Bulls1986/Inkiva/releases/latest","softwareVersion":"0.7.1","featureList":["In-place WYSIWYG Markdown editing","CommonMark and GitHub Flavored Markdown support","Ordinary local Markdown files and folders","Tabs, document outline, Quick Open and folder search","Local history, autosave and crash recovery","KaTeX mathematics and Mermaid, PlantUML and Vega-Lite diagrams","HTML and PDF export","Windows x64 and macOS desktop applications"]}]}7:X
+e:X
+e:C
+f:[["children",{"s":"__PAGE__","h":160,"d":{"r":"$L10","p":"$@11","v":null,"s":"$7"}}]]
+b:[["children",{"s":{"n":"slug","t":"c","k":"changelog","s":[]},"h":131168,"d":{"r":"$Lc","p":"$@d","v":"$e","s":"$7"},"c":"$Qf"}]]
+8:[["children",{"s":"docs","h":262240,"d":{"r":"$L9","p":"$@a","v":null,"s":"$7"},"c":"$Qb"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1mi5kzzozsv76.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/0k70hjlo--8kd.js","async":true}]],["$","html",null,{"lang":"en","data-theme":"dark","className":"MwEO2a_variable Gb1_vG_variable","children":[["$","head",null,{"children":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"(function(){try{var t=localStorage.getItem(\"inkiva-theme\");if(!t)t=\"dark\";document.documentElement.setAttribute('data-theme',t);}catch(e){document.documentElement.setAttribute('data-theme',\"dark\");}})();"}}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"(function(){try{document.documentElement.lang=(location.pathname.indexOf('/zh-CN')===0||location.pathname.indexOf('/docs/zh-CN')===0)?'zh-CN':'en';}catch(e){}})();"}}]]}],["$","body",null,{"children":[["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$5"}}]]}]]}]]}],"p":"$@6","v":null,"s":"$7"},"c":"$Q8"},"h":{"r":"$L12","p":"$@13","v":null,"s":"$7"}},"u":"$@14","b":"xg7AJP4cH5k0vH9NXdpZi"}
+15:"/_next/static/chunks/2o8otldlf2x1o.js"
+16:I[6015,["$2","$15"],"default"]
+17:"/_next/static/chunks/2pqb8ebiqd0wt.js"
+18:I[83809,["$2","$15","$17"],""]
+19:I[60262,["$2","$15","$17"],"default"]
+1a:I[7282,["$2","$15","$17"],"default"]
+21:"ViewportBoundary"
+22:I[27821,["$2"],"$21"]
+23:"MetadataBoundary"
+24:I[27821,["$2"],"$23"]
+25:"$Sreact.suspense"
+26:I[55428,["$2"],"IconMark"]
+:HL["/_next/static/chunks/3244xxouzu09n.css","style"]
+9:["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3244xxouzu09n.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/2o8otldlf2x1o.js","async":true}]],[["$","div",null,{"className":"bg-fx"}],["$","div",null,{"className":"bg-grid"}],["$","$L16",null,{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]]]}]
+c:["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[["$","main",null,{"className":"doc-main doc-notfound","children":["$","article",null,{"className":"doc-article","children":[["$","div",null,{"className":"doc-eyebrow","children":"404"}],["$","h1",null,{"className":"art-title","children":"Page not found"}],["$","p",null,{"className":"art-lead","children":["The page you're looking for has moved or never existed. Try the documentation home, or press ",["$","code",null,{"className":"inline","children":"⌘K"}]," to search."]}],["$","p",null,{"children":["$","$L18",null,{"className":"doc-cta","href":"/docs/introduction/","children":["Back to ","Introduction"]}]}]]}]}],[]]}]]}]
+1b:T35fa,<h2 id="v071--ui-polish-accessibility-and-i18n-fixes">v0.7.1 — UI polish, accessibility and i18n fixes<a class="anchor" aria-hidden="true" tabindex="-1" href="#v071--ui-polish-accessibility-and-i18n-fixes">#</a></h2>
+<p>Published 2026-12-04.</p>
+<p><strong>Fixes and improvements</strong></p>
+<ul>
+<li><strong>Recovery Center localization and layout</strong>: Moved all remaining hardcoded Chinese labels in the Recovery Center and recovery banner into the English and Chinese locale bundles, and prevented long file paths from pushing action buttons out of the preview header.</li>
+<li><strong>Narrow-window sidebar behavior</strong>: Raised the overlay sidebar above the tab bar at narrow window widths (<span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>≤590px</span></span></code></span>) with a dismissible backdrop and <span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>Esc</span></span></code></span> support, and switched sidebar navigation below <span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>260px</span></span></code></span> to centered icons with hover/focus tooltips instead of truncated single-character labels.</li>
+<li><strong>Dark theme contrast and task checkboxes</strong>: Lightened the Dark theme accent color for WCAG AA contrast (<span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>≥4.5:1</span></span></code></span>), separated solid button/switch accent fills for balanced contrast, and increased unchecked task-list checkbox border contrast (<span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>≥3:1</span></span></code></span>) across Light, Dark, and Paper themes.</li>
+<li><strong>Preferences cleanup</strong>: Removed repetitive "applies immediately" noise from instant settings, kept compact status pills only for restart/reopen/error states, standardized toggle switch styling across all three themes without global style leakage, removed italic styling on numeric range readouts, and removed the permanently disabled "Miscellaneous" (<span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>preferHeadingStyle</span></span></code></span>) section from Markdown preferences.</li>
+<li><strong>Import/Export dialogs and PDF preview surface</strong>: Added accessible close (<span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>×</span></span></code></span>) buttons to the Import and Export dialogs (preserving save-in-progress protection), fixed the PDF preview backdrop surface token so white pages stand out clearly in Light theme, and scoped <span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>.el-input-number</span></span></code></span> overrides to the export dialog.</li>
+<li><strong>Help menu cleanup and bilingual docs</strong>: Removed duplicate GitHub repository links from the Help menu and routed <strong>Markdown Syntax</strong> directly to the matching English or Simplified Chinese official documentation page on <span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>www.inkiva.net</span></span></code></span>.</li>
+</ul>
+<p><strong>Compatibility and release</strong></p>
+<ul>
+<li>Markdown files remain the source of truth. Existing <span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>preferences.json</span></span></code></span> files remain compatible.</li>
+<li>Official desktop packages are published for Windows x64 and macOS Intel/Apple Silicon.</li>
+<li>macOS packages remain unsigned and not notarized. Gatekeeper may require an explicit first-launch approval; follow the instructions on the <a href="https://github.com/Bulls1986/Inkiva/releases/tag/v0.7.1" class="link">v0.7.1 release page</a>.</li>
+</ul>
+<h2 id="v070--long-form-folding-and-paginated-pdf-export">v0.7.0 — Long-form folding and paginated PDF export<a class="anchor" aria-hidden="true" tabindex="-1" href="#v070--long-form-folding-and-paginated-pdf-export">#</a></h2>
+<p>Published 2026-12-03.</p>
+<p><strong>Features</strong></p>
+<ul>
+<li><strong>Heading section folding</strong>: Collapse and expand H1–H6 sections directly in the WYSIWYG editor (pointer or keyboard), with nested heading states preserved. Navigating via Outline, in-document Find, or in-document heading links expands only the blocking ancestors. Folding affects display only—saving, copying, Source Code Mode, and exports always keep the full document.</li>
+<li><strong>Cross-session folding persistence</strong>: Collapse states for saved documents are stored by file identity and restored when reopening the document.</li>
+<li><strong>Paginated PDF preview and same-artifact save</strong>: Generate and refresh an actual paginated PDF preview inside the overhauled Export Options dialog, inspect page count and layout page by page, and save the exact generated PDF without re-rendering or race-condition overwrites.</li>
+<li><strong>Automatic PDF page numbers</strong>: Opt-in <strong>Show page numbers</strong> control in Header &#x26; Footer renders centered <span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>Page N / M</span></span></code></span> (<span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>第 N / M 页</span></span></code></span>) on its own line below the footer inside the bottom margin, with a layout guard that blocks saving if body, footer, and page number would collide.</li>
+<li><strong>Missing-image placeholders in PDF export</strong>: Missing local images render as visible placeholders inside an isolated print shell—preserving known image dimensions where available, flagging compact placeholders whose pagination may shift, and summarizing missing counts in a privacy-safe banner without blocking export or altering source Markdown.</li>
+</ul>
+<p><strong>Fixes and improvements</strong></p>
+<ul>
+<li>Fixed long-document PDF and print footers overlapping body text by moving footers into CSS <span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>@page</span></span></code></span> margin boxes.</li>
+<li>Fixed a save-dialog race that could write a stale PDF artifact after export settings changed.</li>
+<li>Fixed dismissed recovery banners reappearing after restarting the application.</li>
+<li>Fixed sidebar scrollbars overlapping the resize handle by reserving a dedicated scrollbar gutter.</li>
+<li>Unified user-facing English and Chinese UI copy and user guides from "workspace / 工作区" to "opened folder / 已打开的文件夹" and "open documents / 已打开的文档".</li>
+</ul>
+<p><strong>Compatibility and release</strong></p>
+<ul>
+<li>Markdown files remain the source of truth. No proprietary syntax or separate document database is introduced.</li>
+<li>Official desktop packages are published for Windows x64 and macOS Intel/Apple Silicon.</li>
+<li>macOS packages remain unsigned and not notarized. Gatekeeper may require an explicit first-launch approval; follow the instructions on the <a href="https://github.com/Bulls1986/Inkiva/releases/tag/v0.7.0" class="link">v0.7.0 release page</a>.</li>
+</ul>
+<h2 id="v060--document-navigation-and-asset-experience">v0.6.0 — Document navigation and asset experience<a class="anchor" aria-hidden="true" tabindex="-1" href="#v060--document-navigation-and-asset-experience">#</a></h2>
+<p>Published 2026-10-29.</p>
+<p><strong>Features</strong></p>
+<ul>
+<li>Workspace-aware relative Markdown link indexing and backlinks, including navigation to the source occurrence.</li>
+<li>Link candidate completion and deliberate cross-document or heading navigation.</li>
+<li>Broken local-link diagnostics with explicit, guarded repair rather than silent source rewrites.</li>
+<li>Safer rename/move reference repair with conflict handling and recovery.</li>
+<li>Image insertion and paste improvements, safer relative paths, relinking and missing-resource recovery.</li>
+<li>Outline keyboard/focus correctness, table regression fixes and workspace lifecycle hardening.</li>
+</ul>
+<p><strong>Compatibility and release</strong></p>
+<ul>
+<li>Markdown files remain the source of truth. No proprietary wiki syntax or separate document database is introduced.</li>
+<li>Official desktop packages are published for Windows x64 and macOS Intel/Apple Silicon.</li>
+<li>macOS packages are unsigned and not notarized. Gatekeeper may require an explicit first-launch approval; follow the instructions on the <a href="https://github.com/Bulls1986/Inkiva/releases/tag/v0.6.0" class="link">v0.6.0 release page</a>.</li>
+</ul>
+<h2 id="v050--reliability-and-workspace-experience">v0.5.0 — Reliability and workspace experience<a class="anchor" aria-hidden="true" tabindex="-1" href="#v050--reliability-and-workspace-experience">#</a></h2>
+<p>Published 2026-10-08.</p>
+<ul>
+<li>Added crash recovery for untitled drafts and safer Local History restore.</li>
+<li>Improved workspace/session restore, file identity across rename/move, and recovery of unsaved work.</li>
+<li>Improved input/IME continuity, selection and caret predictability, inline syntax fidelity, and Source/WYSIWYG continuity.</li>
+<li>Strengthened operation-based Undo grouping, structured-block keyboard editing, and table editing correctness.</li>
+<li>Added Focus and Typewriter writing-view stability.</li>
+</ul>
+<p>See the <a href="https://github.com/Bulls1986/Inkiva/releases/tag/v0.5.0" class="link">v0.5.0 release</a>.</p>
+<h2 id="v041--architecture-stability-and-performance">v0.4.1 — Architecture, stability and performance<a class="anchor" aria-hidden="true" tabindex="-1" href="#v041--architecture-stability-and-performance">#</a></h2>
+<p>Published 2026-09-24.</p>
+<ul>
+<li>Improved large-document activation and renderer/editor performance.</li>
+<li>Strengthened editor runtime boundaries, typed IPC contracts, event-bus ownership, virtual-surface behavior and background scheduler lifecycle.</li>
+<li>Improved command focus readiness, async geometry stability, benchmark trustworthiness and lifecycle/memory ownership.</li>
+<li>Added architecture and correctness governance to make future changes more predictable.</li>
+</ul>
+<p>See the <a href="https://github.com/Bulls1986/Inkiva/releases/tag/v0.4.1" class="link">v0.4.1 release</a>.</p>
+<h2 id="v040--desktop-ux-and-rendering-improvements">v0.4.0 — Desktop UX and rendering improvements<a class="anchor" aria-hidden="true" tabindex="-1" href="#v040--desktop-ux-and-rendering-improvements">#</a></h2>
+<p>Published 2026-09-21.</p>
+<ul>
+<li>Refined the desktop titlebar, editor layout and document status presentation.</li>
+<li>Improved manual-save/autosave ordering and unsaved-close protection.</li>
+<li>Added top-level block virtualization and improved virtualized scrolling with asynchronous diagrams.</li>
+<li>Improved settings persistence and website metadata/canonical URLs.</li>
+</ul>
+<p>See the <a href="https://github.com/Bulls1986/Inkiva/releases/tag/v0.4.0" class="link">v0.4.0 release</a>.</p>
+<h2 id="v030">v0.3.0<a class="anchor" aria-hidden="true" tabindex="-1" href="#v030">#</a></h2>
+<p>Inkiva's document-first release. The editor keeps standard Markdown files and folders at the center of the workflow.</p>
+<p><strong>Features</strong></p>
+<ul>
+<li>Recent documents and folders on the welcome surface, with pin, remove, clear, and reveal actions.</li>
+<li>Quick Open, document tabs, optional two-pane comparison, outline navigation, and folder-wide Markdown search.</li>
+<li>Standard Markdown links, backlinks, image paths, tables, diagrams, and code blocks remain portable.</li>
+<li>Local history, autosave/recovery protection, updater validation, and release artifact checks are part of the quality gate.</li>
+<li>Official desktop packages are published for Windows x64 and macOS Intel/Apple Silicon.</li>
+</ul>
+<p><strong>Compatibility</strong></p>
+<ul>
+<li>Existing CommonMark/GFM documents remain plain Markdown; Inkiva does not add Wiki Links, hidden markers, or a workspace database.</li>
+<li>macOS packages are currently unsigned/not notarized; Gatekeeper may require an explicit first launch approval.</li>
+</ul>
+<h2 id="v020">v0.2.0<a class="anchor" aria-hidden="true" tabindex="-1" href="#v020">#</a></h2>
+<ul>
+<li>Established the Inkiva brand, three application appearances, and a neutral Paper surface.</li>
+<li>Added reliable session restore, autosave queueing, updater state handling, performance checks, and the initial Windows/macOS packaging contract.</li>
+</ul>
+<h2 id="v010">v0.1.0<a class="anchor" aria-hidden="true" tabindex="-1" href="#v010">#</a></h2>
+<ul>
+<li>Initial Inkiva desktop release with WYSIWYG Markdown editing, source mode, folder browsing, export, themes, and standard Markdown compatibility.</li>
+</ul>10:["$","$1","c",{"children":[["$","div",null,{"className":"docs-shell","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"TechArticle\",\"@id\":\"https://www.inkiva.net/docs/changelog/#article\",\"headline\":\"Changelog\",\"description\":\"Release history\",\"url\":\"https://www.inkiva.net/docs/changelog/\",\"inLanguage\":\"en-US\",\"isPartOf\":{\"@id\":\"https://www.inkiva.net/#website\"},\"author\":{\"@id\":\"https://www.inkiva.net/#organization\"},\"publisher\":{\"@id\":\"https://www.inkiva.net/#organization\"},\"mainEntityOfPage\":{\"@id\":\"https://www.inkiva.net/docs/changelog/#page\"}},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://www.inkiva.net/docs/changelog/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Inkiva · 墨映\",\"item\":\"https://www.inkiva.net/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Documentation\",\"item\":\"https://www.inkiva.net/docs/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Changelog\",\"item\":\"https://www.inkiva.net/docs/changelog/\"}]}]}"}}],["$","$L19",null,{"activeTab":"dev","activeHref":"/docs/changelog/"}],["$","main",null,{"className":"doc-main","children":[["$","$L1a",null,{}],["$","article",null,{"className":"doc-article","lang":"en","children":[["$","nav",null,{"className":"breadcrumb","aria-label":"Breadcrumb","children":[["$","$L18",null,{"href":"/docs/dev/overview/","children":"Developer docs"}],["$","span",null,{"className":"sep","children":"/"}],["$","span",null,{"className":"cur","children":"Project"}],["$","span",null,{"className":"sep","children":"/"}],["$","span",null,{"className":"cur","children":"Changelog"}]]}],["$","div",null,{"className":"doc-eyebrow","children":"Developer documentation"}],["$","h1",null,{"className":"art-title","children":"Changelog"}],null,["$","div",null,{"className":"prose","dangerouslySetInnerHTML":{"__html":"$1b"}}],"$L1c","$L1d"]}]]}],"$L1e"]}],["$L1f"],"$L20"]}]
+12:["$","$1","h",{"children":[null,["$","$L22",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#0b63e5"}]]}],["$","$L24",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$25",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Changelog · Inkiva Docs"}],["$","meta","1",{"name":"description","content":"Release history"}],["$","meta","2",{"name":"application-name","content":"Inkiva · 墨映"}],["$","link","3",{"rel":"author","href":"https://github.com/Bulls1986"}],["$","meta","4",{"name":"author","content":"Bulls1986"}],["$","meta","5",{"name":"keywords","content":"markdown editor,document-first Markdown,CommonMark,GitHub Flavored Markdown,GFM,KaTeX,Mermaid,PlantUML,Electron,macOS,Windows,Apple silicon"}],["$","meta","6",{"name":"creator","content":"Bulls1986"}],["$","link","7",{"rel":"canonical","href":"https://www.inkiva.net/docs/changelog/"}],["$","meta","8",{"property":"og:title","content":"Changelog · Inkiva Docs"}],["$","meta","9",{"property":"og:description","content":"Release history"}],["$","meta","10",{"property":"og:url","content":"https://www.inkiva.net/docs/changelog/"}],["$","meta","11",{"property":"og:site_name","content":"Inkiva · 墨映"}],["$","meta","12",{"property":"og:locale","content":"en_US"}],["$","meta","13",{"property":"og:image","content":"https://www.inkiva.net/assets/inkiva-og.png"}],["$","meta","14",{"property":"og:image:width","content":"1200"}],["$","meta","15",{"property":"og:image:height","content":"630"}],["$","meta","16",{"property":"og:image:alt","content":"Inkiva Markdown Editor — document-first WYSIWYG Markdown editing"}],["$","meta","17",{"property":"og:type","content":"article"}],["$","meta","18",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","19",{"name":"twitter:title","content":"Changelog · Inkiva Docs"}],["$","meta","20",{"name":"twitter:description","content":"Release history"}],["$","meta","21",{"name":"twitter:image","content":"https://www.inkiva.net/assets/inkiva-og.png"}],["$","meta","22",{"name":"twitter:image:alt","content":"Inkiva Markdown Editor — document-first WYSIWYG Markdown editing"}],["$","meta","23",{"name":"twitter:image:width","content":"1200"}],["$","meta","24",{"name":"twitter:image:height","content":"630"}],["$","link","25",{"rel":"icon","href":"/favicon.png"}],["$","$L26","26",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]
+27:I[22570,["$2","$15","$17"],"default"]
+28:I[27821,["$2"],"OutletBoundary"]
+7:300
+1c:["$","nav",null,{"className":"pager","aria-label":"Previous / next page","children":[["$","$L18",null,{"className":"prev","href":"/docs/dev/code-of-conduct/","children":[["$","span",null,{"className":"dir","children":[["$","svg",null,{"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"2","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":true,"children":["$","path",null,{"d":"M19 12H5M12 5l-7 7 7 7"}]}],"Previous"]}],["$","span",null,{"className":"nm","children":"Code of conduct"}]]}],["$","$L18",null,{"className":"next","href":"/docs/zh-CN/introduction/","children":[["$","span",null,{"className":"dir","children":["Next",["$","svg",null,{"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"2","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":true,"children":["$","path",null,{"d":"M5 12h14M12 5l7 7-7 7"}]}]]}],["$","span",null,{"className":"nm","children":"中文使用手册"}]]}]]}]
+1d:["$","footer",null,{"className":"doc-footer","children":[["$","span",null,{"children":"Last reviewed in the develop branch · open source under the GPL-3.0 license."}],["$","a",null,{"className":"edit-link","href":"https://github.com/Bulls1986/Inkiva/edit/develop/packages/website/content/docs/CHANGELOG.md","target":"_blank","rel":"noopener noreferrer","children":[["$","svg",null,{"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"2","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":true,"children":[["$","path",null,{"d":"M12 20h9"}],["$","path",null,{"d":"M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4z"}]]}],"Edit this page on GitHub"]}]]}]
+1e:["$","$L27",null,{"entries":[{"id":"v071--ui-polish-accessibility-and-i18n-fixes","text":"v0.7.1 — UI polish, accessibility and i18n fixes","depth":2},{"id":"v070--long-form-folding-and-paginated-pdf-export","text":"v0.7.0 — Long-form folding and paginated PDF export","depth":2},{"id":"v060--document-navigation-and-asset-experience","text":"v0.6.0 — Document navigation and asset experience","depth":2},{"id":"v050--reliability-and-workspace-experience","text":"v0.5.0 — Reliability and workspace experience","depth":2},{"id":"v041--architecture-stability-and-performance","text":"v0.4.1 — Architecture, stability and performance","depth":2},{"id":"v040--desktop-ux-and-rendering-improvements","text":"v0.4.0 — Desktop UX and rendering improvements","depth":2},{"id":"v030","text":"v0.3.0","depth":2},{"id":"v020","text":"v0.2.0","depth":2},{"id":"v010","text":"v0.1.0","depth":2}]}]
+1f:["$","script","script-0",{"src":"/_next/static/chunks/2pqb8ebiqd0wt.js","async":true}]
+20:["$","$L28",null,{"children":["$","$25",null,{"name":"Next.MetadataOutlet","children":"$@29"}]}]
+14:true
+7:C
+29:null
+d:"$undefined"
+a:"$undefined"
+6:"$undefined"
+13:"$undefined"
+11:"$undefined"
