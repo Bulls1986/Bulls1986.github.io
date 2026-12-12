@@ -1,0 +1,26 @@
+2:"$Sreact.fragment"
+3:"/_next/static/chunks/0k70hjlo--8kd.js"
+4:I[6606,["$3"],"default"]
+5:I[42776,["$3"],"default"]
+a:"/_next/static/chunks/2hi9aewvg_3i3.js"
+b:I[87131,["$3","$a"],"default"]
+c:I[27821,["$3"],"OutletBoundary"]
+d:"$Sreact.suspense"
+10:"ViewportBoundary"
+11:I[27821,["$3"],"$10"]
+12:"MetadataBoundary"
+13:I[27821,["$3"],"$12"]
+14:I[55428,["$3"],"IconMark"]
+7:X
+7:C
+8:X
+9:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$Lb",null,{"locale":"zh-CN"}],[["$","script","script-0",{"src":"/_next/static/chunks/2hi9aewvg_3i3.js","async":true}]],["$","$Lc",null,{"children":["$","$d",null,{"name":"Next.MetadataOutlet","children":"$@e"}]}]]}],"p":"$@f","v":null,"s":"$8"}}]]
+1:[["children",{"s":"zh-CN","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@6","v":"$7","s":"$8"},"c":"$Q9"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L11",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#0b63e5"}]]}],["$","$L13",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$d",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Inkiva（墨映）Markdown 编辑器 — 免费开源所见即所得编辑器 | Inkiva"}],["$","meta","1",{"name":"description","content":"Inkiva（墨映）是一款免费开源的所见即所得 Markdown 桌面编辑器，支持 Windows 和 macOS。直接编辑普通 CommonMark/GFM 文件，并提供本地导航、历史记录与崩溃恢复。"}],["$","meta","2",{"name":"application-name","content":"Inkiva · 墨映"}],["$","link","3",{"rel":"author","href":"https://github.com/Bulls1986"}],["$","meta","4",{"name":"author","content":"Bulls1986"}],["$","meta","5",{"name":"keywords","content":"markdown editor,document-first Markdown,CommonMark,GitHub Flavored Markdown,GFM,KaTeX,Mermaid,PlantUML,Electron,macOS,Windows,Apple silicon"}],["$","meta","6",{"name":"creator","content":"Bulls1986"}],["$","link","7",{"rel":"canonical","href":"https://www.inkiva.net/zh-CN/"}],["$","link","8",{"rel":"alternate","hrefLang":"x-default","href":"https://www.inkiva.net/"}],["$","link","9",{"rel":"alternate","hrefLang":"en-US","href":"https://www.inkiva.net/"}],["$","link","10",{"rel":"alternate","hrefLang":"zh-CN","href":"https://www.inkiva.net/zh-CN/"}],["$","meta","11",{"property":"og:title","content":"Inkiva（墨映）Markdown 编辑器 — 免费开源所见即所得编辑器"}],["$","meta","12",{"property":"og:description","content":"Inkiva（墨映）是一款免费开源的所见即所得 Markdown 桌面编辑器，支持 Windows 和 macOS。直接编辑普通 CommonMark/GFM 文件，并提供本地导航、历史记录与崩溃恢复。"}],["$","meta","13",{"property":"og:url","content":"https://www.inkiva.net/zh-CN/"}],["$","meta","14",{"property":"og:site_name","content":"Inkiva · 墨映"}],["$","meta","15",{"property":"og:locale","content":"zh_CN"}],["$","meta","16",{"property":"og:image","content":"https://www.inkiva.net/assets/inkiva-og.png"}],["$","meta","17",{"property":"og:image:width","content":"1200"}],["$","meta","18",{"property":"og:image:height","content":"630"}],["$","meta","19",{"property":"og:image:alt","content":"Inkiva Markdown Editor — document-first WYSIWYG Markdown editing"}],["$","meta","20",{"property":"og:type","content":"website"}],["$","meta","21",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","22",{"name":"twitter:title","content":"Inkiva（墨映）Markdown 编辑器 — 免费开源所见即所得编辑器"}],["$","meta","23",{"name":"twitter:description","content":"Inkiva（墨映）是一款免费开源的所见即所得 Markdown 桌面编辑器，支持 Windows 和 macOS。直接编辑普通 CommonMark/GFM 文件，并提供本地导航、历史记录与崩溃恢复。"}],["$","meta","24",{"name":"twitter:image","content":"https://www.inkiva.net/assets/inkiva-og.png"}],["$","meta","25",{"name":"twitter:image:alt","content":"Inkiva Markdown Editor — document-first WYSIWYG Markdown editing"}],["$","meta","26",{"name":"twitter:image:width","content":"1200"}],["$","meta","27",{"name":"twitter:image:height","content":"630"}],["$","link","28",{"rel":"icon","href":"/favicon.png"}],["$","$L14","29",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@15","v":null,"s":"$8"}},"u":"$@16","b":"oheCMxgF6xKU-f-CTVHZj"}
+e:null
+16:true
+8:300
+8:C
+6:"$undefined"
+15:"$undefined"
+f:"$undefined"

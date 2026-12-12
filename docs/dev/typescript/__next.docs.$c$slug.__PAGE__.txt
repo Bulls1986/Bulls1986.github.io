@@ -1,0 +1,101 @@
+2:"$Sreact.fragment"
+3:"/_next/static/chunks/0k70hjlo--8kd.js"
+4:"/_next/static/chunks/0sy1g1eblkwcr.js"
+5:I[6015,["$3","$4"],"default"]
+6:I[6606,["$3"],"default"]
+7:I[42776,["$3"],"default"]
+b:"/_next/static/chunks/2pqb8ebiqd0wt.js"
+c:I[83809,["$3","$4","$b"],""]
+10:I[60262,["$3","$4","$b"],"default"]
+11:I[7282,["$3","$4","$b"],"default"]
+19:"ViewportBoundary"
+1a:I[27821,["$3"],"$19"]
+1b:"MetadataBoundary"
+1c:I[27821,["$3"],"$1b"]
+1d:"$Sreact.suspense"
+1e:I[55428,["$3"],"IconMark"]
+:HL["/_next/static/chunks/3244xxouzu09n.css","style"]
+9:X
+e:X
+e:C
+12:T1f76,
+
+<h2 id="toolchain">Toolchain<a class="anchor" aria-hidden="true" tabindex="-1" href="#toolchain">#</a></h2>
+<ul>
+<li>Node.js 22.22.2 or later.</li>
+<li>pnpm 10.x; the root packageManager pin is 10.33.4.</li>
+<li>TypeScript 6.x in the workspace.</li>
+<li>Vue 3 single-file components are checked with vue-tsc, not plain tsc alone.</li>
+</ul>
+<p>The known-good local Windows baseline is Node.js 24.21.0, pnpm 10.33.4 and Python 3.12.x. See the repository environment guide for native build prerequisites.</p>
+<h2 id="package-boundaries">Package boundaries<a class="anchor" aria-hidden="true" tabindex="-1" href="#package-boundaries">#</a></h2>
+<div class="tbl-wrap"><table class="md">
+<thead>
+<tr>
+<th>Package</th>
+<th>Language and responsibility</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>packages/desktop</td>
+<td>TypeScript and Vue 3; Electron main, preload, renderer, shared contracts and desktop UI</td>
+</tr>
+<tr>
+<td>packages/muya</td>
+<td>TypeScript; active Markdown/editor engine exported as @muyajs/core</td>
+</tr>
+<tr>
+<td>packages/website</td>
+<td>TypeScript/React and Next.js website, including documentation rendering</td>
+</tr>
+</tbody>
+</table></div>
+<p>Keep types with the package and domain that owns the behavior. Do not move desktop-specific Electron types into the Muya engine.</p>
+<h2 id="type-ownership">Type ownership<a class="anchor" aria-hidden="true" tabindex="-1" href="#type-ownership">#</a></h2>
+<ul>
+<li><strong>packages/muya/src/</strong> owns the editor engine's public and internal types for Markdown parsing, document/block representation, editor operations and rendering.</li>
+<li><strong>packages/desktop/src/shared/types/</strong> owns cross-process IPC contracts and types shared by main, preload and renderer.</li>
+<li><strong>packages/desktop/src/</strong> feature modules own their local domain types; keep a type close to its only consumer unless it is genuinely shared.</li>
+<li>Vue component and renderer state types belong with their renderer feature; main-process filesystem/updater types remain in the main package.</li>
+</ul>
+<p>The editor engine is the authority for Markdown representation semantics. Desktop must not create a parallel parser, duplicate Muya's block model or introduce an ambient declaration that bypasses the public package boundary.</p>
+<h2 id="muya-public-type-boundary">Muya public type boundary<a class="anchor" aria-hidden="true" tabindex="-1" href="#muya-public-type-boundary">#</a></h2>
+<p>The active package is <strong>@muyajs/core</strong> in <strong>packages/muya/</strong>. Its package exports define the public entrypoint and declaration output. The desktop build resolves the package through the workspace and the Electron/Vite configuration; the renderer must consume the public package surface rather than reaching into arbitrary implementation files.</p>
+<p>The architecture contract is documented in <a href="https://github.com/Bulls1986/Inkiva/blob/develop/docs/architecture/ARCH-06-MUYA-PUBLIC-TYPE-BOUNDARY.md" class="link">ARCH-06 — Muya public type boundary</a>. That contract replaces the old src/muya ambient-declaration bridge. Do not recreate the former src/types/muya.d.ts shim or bypass <span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>@muyajs/core</span></span></code></span>'s public package surface.</p>
+<h2 id="ipc-types">IPC types<a class="anchor" aria-hidden="true" tabindex="-1" href="#ipc-types">#</a></h2>
+<p>The IPC channel registry is <strong>packages/desktop/src/shared/types/ipc.ts</strong>. It owns channel names, directions and declared argument/return/event types. Some not-yet-migrated payloads intentionally remain unknown or broad; narrow them incrementally with focused contract tests rather than claiming every existing channel is deeply typed. See <a href="/docs/dev/ipc/" class="link">IPC</a> and <a href="https://github.com/Bulls1986/Inkiva/blob/develop/docs/architecture/ARCH-02-IPC-CONTRACT.md" class="link">ARCH-02</a>.</p>
+<h2 id="type-checking">Type checking<a class="anchor" aria-hidden="true" tabindex="-1" href="#type-checking">#</a></h2>
+<p>Run the root typecheck from the repository root:</p>
+<figure data-rehype-pretty-code-figure=""><div class="code"><div class="code-bar"><span class="lang">bash</span><button class="copy-btn" type="button" data-copy="pnpm typecheck" aria-label="Copy code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg><span class="label">Copy</span></button></div><pre tabindex="0" data-language="bash" data-theme="github-dark-dimmed github-light"><code data-language="bash" data-theme="github-dark-dimmed github-light" style="display: grid;"><span data-line=""><span style="--shiki-dark:#F69D50;--shiki-light:#6F42C1">pnpm</span><span style="--shiki-dark:#96D0FF;--shiki-light:#032F62"> typecheck</span></span></code></pre></div></figure>
+<p>The root script validates architecture/type-boundary contracts, builds Muya declaration types and runs the desktop Vue/TypeScript check. Use the package-local type command only when changing Muya in isolation:</p>
+<figure data-rehype-pretty-code-figure=""><div class="code"><div class="code-bar"><span class="lang">bash</span><button class="copy-btn" type="button" data-copy="pnpm --filter @muyajs/core lint:types" aria-label="Copy code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg><span class="label">Copy</span></button></div><pre tabindex="0" data-language="bash" data-theme="github-dark-dimmed github-light"><code data-language="bash" data-theme="github-dark-dimmed github-light" style="display: grid;"><span data-line=""><span style="--shiki-dark:#F69D50;--shiki-light:#6F42C1">pnpm</span><span style="--shiki-dark:#6CB6FF;--shiki-light:#005CC5"> --filter</span><span style="--shiki-dark:#96D0FF;--shiki-light:#032F62"> @muyajs/core</span><span style="--shiki-dark:#96D0FF;--shiki-light:#032F62"> lint:types</span></span></code></pre></div></figure>
+<p>For the complete quality gate, use:</p>
+<figure data-rehype-pretty-code-figure=""><div class="code"><div class="code-bar"><span class="lang">bash</span><button class="copy-btn" type="button" data-copy="pnpm check" aria-label="Copy code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg><span class="label">Copy</span></button></div><pre tabindex="0" data-language="bash" data-theme="github-dark-dimmed github-light"><code data-language="bash" data-theme="github-dark-dimmed github-light" style="display: grid;"><span data-line=""><span style="--shiki-dark:#F69D50;--shiki-light:#6F42C1">pnpm</span><span style="--shiki-dark:#96D0FF;--shiki-light:#032F62"> check</span></span></code></pre></div></figure>
+<h2 id="practical-rules">Practical rules<a class="anchor" aria-hidden="true" tabindex="-1" href="#practical-rules">#</a></h2>
+<ul>
+<li>Use <strong>unknown</strong> at untrusted or not-yet-migrated boundaries, then narrow it at the owning layer.</li>
+<li>Avoid adding <strong>any</strong> to bypass a missing contract; fix the contract or add a narrow adapter.</li>
+<li>Use vue-tsc for Vue single-file component checks.</li>
+<li>Keep shared IPC types in the shared contract package; do not import main-process implementation types into renderer code.</li>
+<li>Do not edit generated declaration output by hand.</li>
+<li>When changing a public package export, update the consumer and add a focused boundary test in the same change.</li>
+</ul>f:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"docs-shell","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"TechArticle\",\"@id\":\"https://www.inkiva.net/docs/dev/typescript/#article\",\"headline\":\"TypeScript#\",\"description\":\"Inkiva is a pnpm monorepo. The active desktop application, Muya editor engine and website use TypeScript.\",\"url\":\"https://www.inkiva.net/docs/dev/typescript/\",\"inLanguage\":\"en-US\",\"isPartOf\":{\"@id\":\"https://www.inkiva.net/#website\"},\"author\":{\"@id\":\"https://www.inkiva.net/#organization\"},\"publisher\":{\"@id\":\"https://www.inkiva.net/#organization\"},\"mainEntityOfPage\":{\"@id\":\"https://www.inkiva.net/docs/dev/typescript/#page\"}},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://www.inkiva.net/docs/dev/typescript/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Inkiva · 墨映\",\"item\":\"https://www.inkiva.net/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Documentation\",\"item\":\"https://www.inkiva.net/docs/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"TypeScript#\",\"item\":\"https://www.inkiva.net/docs/dev/typescript/\"}]}]}"}}],["$","$L10",null,{"activeTab":"dev","activeHref":"/docs/dev/typescript/"}],["$","main",null,{"className":"doc-main","children":[["$","$L11",null,{}],["$","article",null,{"className":"doc-article","lang":"en","children":[["$","nav",null,{"className":"breadcrumb","aria-label":"Breadcrumb","children":[["$","$Lc",null,{"href":"/docs/dev/overview/","children":"Developer docs"}],["$","span",null,{"className":"sep","children":"/"}],["$","span",null,{"className":"cur","children":"Architecture & code"}],["$","span",null,{"className":"sep","children":"/"}],["$","span",null,{"className":"cur","children":"TypeScript"}]]}],["$","div",null,{"className":"doc-eyebrow","children":"Developer documentation"}],["$","h1",null,{"className":"art-title","children":"TypeScript#"}],["$","p",null,{"className":"art-lead","children":"Inkiva is a pnpm monorepo. The active desktop application, Muya editor engine and website use TypeScript."}],["$","div",null,{"className":"prose","dangerouslySetInnerHTML":{"__html":"$12"}}],"$L13","$L14"]}]]}],"$L15"]}],["$L16"],"$L17"]}],"p":"$@18","v":null,"s":"$9"}}]]
+a:[["children",{"s":{"n":"slug","t":"c","k":"dev/typescript","s":[]},"h":131168,"d":{"r":["$","$2","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}],"notFound":[["$","main",null,{"className":"doc-main doc-notfound","children":["$","article",null,{"className":"doc-article","children":[["$","div",null,{"className":"doc-eyebrow","children":"404"}],["$","h1",null,{"className":"art-title","children":"Page not found"}],["$","p",null,{"className":"art-lead","children":["The page you're looking for has moved or never existed. Try the documentation home, or press ",["$","code",null,{"className":"inline","children":"⌘K"}]," to search."]}],["$","p",null,{"children":["$","$Lc",null,{"className":"doc-cta","href":"/docs/introduction/","children":["Back to ","Introduction"]}]}]]}]}],[]]}]]}],"p":"$@d","v":"$e","s":"$9"},"c":"$Qf"}]]
+1:[["children",{"s":"docs","h":262208,"d":{"r":["$","$2","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3244xxouzu09n.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/0sy1g1eblkwcr.js","async":true}]],[["$","div",null,{"className":"bg-fx"}],["$","div",null,{"className":"bg-grid"}],["$","$L5",null,{"children":["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]}]]]}],"p":"$@8","v":null,"s":"$9"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":262160,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1a",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#0b63e5"}]]}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1d",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"TypeScript · Inkiva Docs"}],["$","meta","1",{"name":"description","content":"TS conventions & strict mode"}],["$","meta","2",{"name":"application-name","content":"Inkiva · 墨映"}],["$","link","3",{"rel":"author","href":"https://github.com/Bulls1986"}],["$","meta","4",{"name":"author","content":"Bulls1986"}],["$","meta","5",{"name":"keywords","content":"markdown editor,document-first Markdown,CommonMark,GitHub Flavored Markdown,GFM,KaTeX,Mermaid,PlantUML,Electron,macOS,Windows,Apple silicon"}],["$","meta","6",{"name":"creator","content":"Bulls1986"}],["$","link","7",{"rel":"canonical","href":"https://www.inkiva.net/docs/dev/typescript/"}],["$","meta","8",{"property":"og:title","content":"TypeScript · Inkiva Docs"}],["$","meta","9",{"property":"og:description","content":"TS conventions & strict mode"}],["$","meta","10",{"property":"og:url","content":"https://www.inkiva.net/docs/dev/typescript/"}],["$","meta","11",{"property":"og:site_name","content":"Inkiva · 墨映"}],["$","meta","12",{"property":"og:locale","content":"en_US"}],["$","meta","13",{"property":"og:image","content":"https://www.inkiva.net/assets/inkiva-og.png"}],["$","meta","14",{"property":"og:image:width","content":"1200"}],["$","meta","15",{"property":"og:image:height","content":"630"}],["$","meta","16",{"property":"og:image:alt","content":"Inkiva Markdown Editor — document-first WYSIWYG Markdown editing"}],["$","meta","17",{"property":"og:type","content":"article"}],["$","meta","18",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","19",{"name":"twitter:title","content":"TypeScript · Inkiva Docs"}],["$","meta","20",{"name":"twitter:description","content":"TS conventions & strict mode"}],["$","meta","21",{"name":"twitter:image","content":"https://www.inkiva.net/assets/inkiva-og.png"}],["$","meta","22",{"name":"twitter:image:alt","content":"Inkiva Markdown Editor — document-first WYSIWYG Markdown editing"}],["$","meta","23",{"name":"twitter:image:width","content":"1200"}],["$","meta","24",{"name":"twitter:image:height","content":"630"}],["$","link","25",{"rel":"icon","href":"/favicon.png"}],["$","$L1e","26",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1f","v":null,"s":"$9"}},"u":"$@20","b":"oheCMxgF6xKU-f-CTVHZj"}
+21:I[22570,["$3","$4","$b"],"default"]
+22:I[27821,["$3"],"OutletBoundary"]
+13:["$","nav",null,{"className":"pager","aria-label":"Previous / next page","children":[["$","$Lc",null,{"className":"prev","href":"/docs/dev/ipc/","children":[["$","span",null,{"className":"dir","children":[["$","svg",null,{"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"2","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":true,"children":["$","path",null,{"d":"M19 12H5M12 5l-7 7 7 7"}]}],"Previous"]}],["$","span",null,{"className":"nm","children":"IPC"}]]}],["$","$Lc",null,{"className":"next","href":"/docs/dev/performance/","children":[["$","span",null,{"className":"dir","children":["Next",["$","svg",null,{"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"2","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":true,"children":["$","path",null,{"d":"M5 12h14M12 5l7 7-7 7"}]}]]}],["$","span",null,{"className":"nm","children":"Performance"}]]}]]}]
+14:["$","footer",null,{"className":"doc-footer","children":[["$","span",null,{"children":"Last reviewed in the develop branch · open source under the GPL-3.0 license."}],["$","a",null,{"className":"edit-link","href":"https://github.com/Bulls1986/Inkiva/edit/develop/packages/website/content/docs/dev/TYPESCRIPT.md","target":"_blank","rel":"noopener noreferrer","children":[["$","svg",null,{"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"2","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":true,"children":[["$","path",null,{"d":"M12 20h9"}],["$","path",null,{"d":"M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4z"}]]}],"Edit this page on GitHub"]}]]}]
+15:["$","$L21",null,{"entries":[{"id":"toolchain","text":"Toolchain","depth":2},{"id":"package-boundaries","text":"Package boundaries","depth":2},{"id":"type-ownership","text":"Type ownership","depth":2},{"id":"muya-public-type-boundary","text":"Muya public type boundary","depth":2},{"id":"ipc-types","text":"IPC types","depth":2},{"id":"type-checking","text":"Type checking","depth":2},{"id":"practical-rules","text":"Practical rules","depth":2}]}]
+16:["$","script","script-0",{"src":"/_next/static/chunks/2pqb8ebiqd0wt.js","async":true}]
+17:["$","$L22",null,{"children":["$","$1d",null,{"name":"Next.MetadataOutlet","children":"$@23"}]}]
+20:true
+9:300
+23:null
+9:C
+d:"$undefined"
+8:"$undefined"
+1f:"$undefined"
+18:"$undefined"

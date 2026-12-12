@@ -1,0 +1,190 @@
+2:"$Sreact.fragment"
+3:"/_next/static/chunks/0k70hjlo--8kd.js"
+4:"/_next/static/chunks/0sy1g1eblkwcr.js"
+5:I[6015,["$3","$4"],"default"]
+6:I[6606,["$3"],"default"]
+7:I[42776,["$3"],"default"]
+b:"/_next/static/chunks/2pqb8ebiqd0wt.js"
+c:I[83809,["$3","$4","$b"],""]
+11:I[60262,["$3","$4","$b"],"default"]
+12:I[7282,["$3","$4","$b"],"default"]
+1a:"ViewportBoundary"
+1b:I[27821,["$3"],"$1a"]
+1c:"MetadataBoundary"
+1d:I[27821,["$3"],"$1c"]
+1e:"$Sreact.suspense"
+1f:I[55428,["$3"],"IconMark"]
+:HL["/_next/static/chunks/3244xxouzu09n.css","style"]
+9:X
+e:X
+e:C
+10:T4e7,{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://www.inkiva.net/docs/key-bindings/#article","headline":"Key Bindings#","description":"Inkiva supports two shortcut presets. New profiles use the typora preset. Choose the marktext preset in preferences to use the baseline tables in the platform guides, or override individual commands in keybindings.json. The Keybindings settings page also includes a live bilingual keyword search box (with a clear button) to filter commands by name, ID, or shortcut.","url":"https://www.inkiva.net/docs/key-bindings/","inLanguage":"en-US","isPartOf":{"@id":"https://www.inkiva.net/#website"},"author":{"@id":"https://www.inkiva.net/#organization"},"publisher":{"@id":"https://www.inkiva.net/#organization"},"mainEntityOfPage":{"@id":"https://www.inkiva.net/docs/key-bindings/#page"}},{"@type":"BreadcrumbList","@id":"https://www.inkiva.net/docs/key-bindings/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Inkiva · 墨映","item":"https://www.inkiva.net/"},{"@type":"ListItem","position":2,"name":"Documentation","item":"https://www.inkiva.net/docs/"},{"@type":"ListItem","position":3,"name":"Key Bindings#","item":"https://www.inkiva.net/docs/key-bindings/"}]}]}13:T32cd,
+
+<p>Inkiva's supported release platforms are Windows x64 and macOS (Intel and Apple Silicon). Linux is not a supported release platform.</p>
+<p>The file is located in the <a href="/docs/application-data-directory/" class="link">application data directory</a>. Each entry consists of an <span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>id</span></span></code></span>/<span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>accelerator</span></span></code></span> pair in JSON format:</p>
+<figure data-rehype-pretty-code-figure=""><div class="code"><div class="code-bar"><span class="lang">json</span><button class="copy-btn" type="button" data-copy="{
+  &#x22;file.save&#x22;: &#x22;CmdOrCtrl+Shift+S&#x22;,
+  &#x22;file.save-as&#x22;: &#x22;CmdOrCtrl+S&#x22;
+}" aria-label="Copy code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg><span class="label">Copy</span></button></div><pre tabindex="0" data-language="json" data-theme="github-dark-dimmed github-light"><code data-language="json" data-theme="github-dark-dimmed github-light" style="display: grid;"><span data-line=""><span style="--shiki-dark:#ADBAC7;--shiki-light:#24292E">{</span></span>
+<span data-line=""><span style="--shiki-dark:#8DDB8C;--shiki-light:#005CC5">  "file.save"</span><span style="--shiki-dark:#ADBAC7;--shiki-light:#24292E">: </span><span style="--shiki-dark:#96D0FF;--shiki-light:#032F62">"CmdOrCtrl+Shift+S"</span><span style="--shiki-dark:#ADBAC7;--shiki-light:#24292E">,</span></span>
+<span data-line=""><span style="--shiki-dark:#8DDB8C;--shiki-light:#005CC5">  "file.save-as"</span><span style="--shiki-dark:#ADBAC7;--shiki-light:#24292E">: </span><span style="--shiki-dark:#96D0FF;--shiki-light:#032F62">"CmdOrCtrl+S"</span></span>
+<span data-line=""><span style="--shiki-dark:#ADBAC7;--shiki-light:#24292E">}</span></span></code></pre></div></figure>
+<h2 id="default-typora-preset">Default Typora preset<a class="anchor" aria-hidden="true" tabindex="-1" href="#default-typora-preset">#</a></h2>
+<p>The preset changes the most frequently used commands while leaving the rest of the menu bindings available. These are the current overrides; <span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>Command</span></span></code></span> means the macOS modifier and <span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>Ctrl</span></span></code></span> means the Windows modifier.</p>
+<div class="tbl-wrap"><table class="md">
+<thead>
+<tr>
+<th>Command</th>
+<th>Windows</th>
+<th>macOS</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>New tab</td>
+<td><kbd>Ctrl</kbd>+<kbd>N</kbd></td>
+<td><kbd>Command</kbd>+<kbd>N</kbd></td>
+</tr>
+<tr>
+<td>Reopen closed tab</td>
+<td><kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>T</kbd></td>
+<td><kbd>Command</kbd>+<kbd>Shift</kbd>+<kbd>T</kbd></td>
+</tr>
+<tr>
+<td>New window</td>
+<td><kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>N</kbd></td>
+<td><kbd>Command</kbd>+<kbd>Shift</kbd>+<kbd>N</kbd></td>
+</tr>
+<tr>
+<td>Heading 1–6</td>
+<td><kbd>Ctrl</kbd>+<kbd>1</kbd>…<kbd>6</kbd></td>
+<td><kbd>Command</kbd>+<kbd>1</kbd>…<kbd>6</kbd></td>
+</tr>
+<tr>
+<td>Move line / block up or down</td>
+<td><kbd>Alt</kbd>+<kbd>Up</kbd> / <kbd>Down</kbd></td>
+<td><kbd>Option</kbd>+<kbd>Up</kbd> / <kbd>Down</kbd></td>
+</tr>
+<tr>
+<td>Toggle heading section fold</td>
+<td><kbd>Ctrl</kbd>+<kbd>[</kbd></td>
+<td><kbd>Command</kbd>+<kbd>Option</kbd>+<kbd>[</kbd></td>
+</tr>
+<tr>
+<td>Fold all sections</td>
+<td><kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>[</kbd></td>
+<td><kbd>Command</kbd>+<kbd>Option</kbd>+<kbd>Shift</kbd>+<kbd>[</kbd></td>
+</tr>
+<tr>
+<td>Unfold all sections</td>
+<td><kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>]</kbd></td>
+<td><kbd>Command</kbd>+<kbd>Option</kbd>+<kbd>Shift</kbd>+<kbd>]</kbd></td>
+</tr>
+<tr>
+<td>Insert table</td>
+<td><kbd>Ctrl</kbd>+<kbd>T</kbd></td>
+<td><kbd>Command</kbd>+<kbd>Option</kbd>+<kbd>T</kbd></td>
+</tr>
+<tr>
+<td>Insert code block</td>
+<td><kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>K</kbd></td>
+<td><kbd>Command</kbd>+<kbd>Option</kbd>+<kbd>C</kbd></td>
+</tr>
+<tr>
+<td>Insert quote block</td>
+<td><kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>Q</kbd></td>
+<td><kbd>Command</kbd>+<kbd>Option</kbd>+<kbd>Q</kbd></td>
+</tr>
+<tr>
+<td>Insert math block</td>
+<td><kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>M</kbd></td>
+<td><kbd>Command</kbd>+<kbd>Option</kbd>+<kbd>B</kbd></td>
+</tr>
+<tr>
+<td>Insert hyperlink</td>
+<td><kbd>Ctrl</kbd>+<kbd>K</kbd></td>
+<td><kbd>Command</kbd>+<kbd>K</kbd></td>
+</tr>
+<tr>
+<td>Inline code</td>
+<td><kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>`</kbd></td>
+<td><kbd>Command</kbd>+<kbd>Shift</kbd>+<kbd>`</kbd></td>
+</tr>
+<tr>
+<td>Clear formatting</td>
+<td><kbd>Ctrl</kbd>+<kbd>&#x3C;/kbd></kbd></td>
+<td><kbd>Command</kbd>+<kbd>&#x3C;/kbd></kbd></td>
+</tr>
+<tr>
+<td>Source code mode</td>
+<td><kbd>Ctrl</kbd>+<kbd>/</kbd></td>
+<td><kbd>Command</kbd>+<kbd>/</kbd></td>
+</tr>
+<tr>
+<td>Focus mode</td>
+<td><kbd>F8</kbd></td>
+<td><kbd>F8</kbd></td>
+</tr>
+<tr>
+<td>Typewriter mode</td>
+<td><kbd>F9</kbd></td>
+<td><kbd>F9</kbd></td>
+</tr>
+<tr>
+<td>Toggle sidebar</td>
+<td><kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>L</kbd></td>
+<td><kbd>Command</kbd>+<kbd>Shift</kbd>+<kbd>L</kbd></td>
+</tr>
+<tr>
+<td>Toggle Outline</td>
+<td><kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>1</kbd></td>
+<td><kbd>Command</kbd>+<kbd>Control</kbd>+<kbd>1</kbd></td>
+</tr>
+<tr>
+<td>Quick Open</td>
+<td><kbd>Ctrl</kbd>+<kbd>P</kbd></td>
+<td><kbd>Command</kbd>+<kbd>P</kbd></td>
+</tr>
+</tbody>
+</table></div>
+<p>The command palette shortcut remains <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd> on Windows and <kbd>Command</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd> on macOS. The titlebar launcher is also clickable.</p>
+<h2 id="available-modifiers">Available modifiers<a class="anchor" aria-hidden="true" tabindex="-1" href="#available-modifiers">#</a></h2>
+<ul>
+<li><span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>Cmd</span></span></code></span> on macOS</li>
+<li><span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>Option</span></span></code></span> on macOS</li>
+<li><span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>Ctrl</span></span></code></span></li>
+<li><span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>Shift</span></span></code></span></li>
+<li><span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>Alt</span></span></code></span> (equal to <span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>Option</span></span></code></span> on macOS)</li>
+</ul>
+<p>Do not bind <span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>AltGr</span></span></code></span>; use <span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>Ctrl+Alt</span></span></code></span> instead.</p>
+<h2 id="available-keys">Available keys<a class="anchor" aria-hidden="true" tabindex="-1" href="#available-keys">#</a></h2>
+<ul>
+<li><span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>0-9</span></span></code></span>, <span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>A-Z</span></span></code></span>, <span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>F1-F24</span></span></code></span>, and punctuation such as <span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>/</span></span></code></span> or <span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>#</span></span></code></span></li>
+<li><span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>Plus</span></span></code></span>, <span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>Space</span></span></code></span>, <span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>Tab</span></span></code></span>, <span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>Backspace</span></span></code></span>, <span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>Delete</span></span></code></span>, <span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>Insert</span></span></code></span>, <span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>Return/Enter</span></span></code></span>, <span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>Esc</span></span></code></span>, <span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>Home</span></span></code></span>, <span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>End</span></span></code></span>, and <span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>PrintScreen</span></span></code></span></li>
+<li><span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>Up</span></span></code></span>, <span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>Down</span></span></code></span>, <span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>Left</span></span></code></span>, and <span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>Right</span></span></code></span></li>
+<li><span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>PageUp</span></span></code></span> and <span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>PageDown</span></span></code></span></li>
+<li>Empty string <span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>""</span></span></code></span> to unset an accelerator</li>
+</ul>
+<h2 id="platform-tables">Platform tables<a class="anchor" aria-hidden="true" tabindex="-1" href="#platform-tables">#</a></h2>
+<ul>
+<li><a href="/docs/key-bindings-macos/" class="link">Key bindings for macOS</a></li>
+<li><a href="/docs/key-bindings-windows/" class="link">Key bindings for Windows</a></li>
+</ul>f:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"docs-shell","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$10"}}],["$","$L11",null,{"activeTab":"user","activeHref":"/docs/key-bindings/"}],["$","main",null,{"className":"doc-main","children":[["$","$L12",null,{}],["$","article",null,{"className":"doc-article","lang":"en","children":[["$","nav",null,{"className":"breadcrumb","aria-label":"Breadcrumb","children":[["$","$Lc",null,{"href":"/docs/introduction/","children":"User docs"}],["$","span",null,{"className":"sep","children":"/"}],["$","span",null,{"className":"cur","children":"Configuration"}],["$","span",null,{"className":"sep","children":"/"}],["$","span",null,{"className":"cur","children":"Key bindings"}]]}],["$","div",null,{"className":"doc-eyebrow","children":"User documentation"}],["$","h1",null,{"className":"art-title","children":"Key Bindings#"}],["$","p",null,{"className":"art-lead","children":"Inkiva supports two shortcut presets. New profiles use the typora preset. Choose the marktext preset in preferences to use the baseline tables in the platform guides, or override individual commands in keybindings.json. The Keybindings settings page also includes a live bilingual keyword search box (with a clear button) to filter commands by name, ID, or shortcut."}],["$","div",null,{"className":"prose","dangerouslySetInnerHTML":{"__html":"$13"}}],"$L14","$L15"]}]]}],"$L16"]}],["$L17"],"$L18"]}],"p":"$@19","v":null,"s":"$9"}}]]
+a:[["children",{"s":{"n":"slug","t":"c","k":"key-bindings","s":[]},"h":131168,"d":{"r":["$","$2","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}],"notFound":[["$","main",null,{"className":"doc-main doc-notfound","children":["$","article",null,{"className":"doc-article","children":[["$","div",null,{"className":"doc-eyebrow","children":"404"}],["$","h1",null,{"className":"art-title","children":"Page not found"}],["$","p",null,{"className":"art-lead","children":["The page you're looking for has moved or never existed. Try the documentation home, or press ",["$","code",null,{"className":"inline","children":"⌘K"}]," to search."]}],["$","p",null,{"children":["$","$Lc",null,{"className":"doc-cta","href":"/docs/introduction/","children":["Back to ","Introduction"]}]}]]}]}],[]]}]]}],"p":"$@d","v":"$e","s":"$9"},"c":"$Qf"}]]
+1:[["children",{"s":"docs","h":262208,"d":{"r":["$","$2","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3244xxouzu09n.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/0sy1g1eblkwcr.js","async":true}]],[["$","div",null,{"className":"bg-fx"}],["$","div",null,{"className":"bg-grid"}],["$","$L5",null,{"children":["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]}]]]}],"p":"$@8","v":null,"s":"$9"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":262160,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1b",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#0b63e5"}]]}],["$","$L1d",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1e",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Key bindings · Inkiva Docs"}],["$","meta","1",{"name":"description","content":"Default & custom shortcuts"}],["$","meta","2",{"name":"application-name","content":"Inkiva · 墨映"}],["$","link","3",{"rel":"author","href":"https://github.com/Bulls1986"}],["$","meta","4",{"name":"author","content":"Bulls1986"}],["$","meta","5",{"name":"keywords","content":"markdown editor,document-first Markdown,CommonMark,GitHub Flavored Markdown,GFM,KaTeX,Mermaid,PlantUML,Electron,macOS,Windows,Apple silicon"}],["$","meta","6",{"name":"creator","content":"Bulls1986"}],["$","link","7",{"rel":"canonical","href":"https://www.inkiva.net/docs/key-bindings/"}],["$","link","8",{"rel":"alternate","hrefLang":"en-US","href":"https://www.inkiva.net/docs/key-bindings/"}],["$","link","9",{"rel":"alternate","hrefLang":"zh-CN","href":"https://www.inkiva.net/docs/zh-CN/key-bindings/"}],["$","meta","10",{"property":"og:title","content":"Key bindings · Inkiva Docs"}],["$","meta","11",{"property":"og:description","content":"Default & custom shortcuts"}],["$","meta","12",{"property":"og:url","content":"https://www.inkiva.net/docs/key-bindings/"}],["$","meta","13",{"property":"og:site_name","content":"Inkiva · 墨映"}],["$","meta","14",{"property":"og:locale","content":"en_US"}],["$","meta","15",{"property":"og:image","content":"https://www.inkiva.net/assets/inkiva-og.png"}],["$","meta","16",{"property":"og:image:width","content":"1200"}],["$","meta","17",{"property":"og:image:height","content":"630"}],["$","meta","18",{"property":"og:image:alt","content":"Inkiva Markdown Editor — document-first WYSIWYG Markdown editing"}],["$","meta","19",{"property":"og:type","content":"article"}],["$","meta","20",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","21",{"name":"twitter:title","content":"Key bindings · Inkiva Docs"}],["$","meta","22",{"name":"twitter:description","content":"Default & custom shortcuts"}],["$","meta","23",{"name":"twitter:image","content":"https://www.inkiva.net/assets/inkiva-og.png"}],["$","meta","24",{"name":"twitter:image:alt","content":"Inkiva Markdown Editor — document-first WYSIWYG Markdown editing"}],["$","meta","25",{"name":"twitter:image:width","content":"1200"}],["$","meta","26",{"name":"twitter:image:height","content":"630"}],["$","link","27",{"rel":"icon","href":"/favicon.png"}],["$","$L1f","28",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@20","v":null,"s":"$9"}},"u":"$@21","b":"oheCMxgF6xKU-f-CTVHZj"}
+22:I[22570,["$3","$4","$b"],"default"]
+23:I[27821,["$3"],"OutletBoundary"]
+14:["$","nav",null,{"className":"pager","aria-label":"Previous / next page","children":[["$","$Lc",null,{"className":"prev","href":"/docs/preferences/","children":[["$","span",null,{"className":"dir","children":[["$","svg",null,{"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"2","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":true,"children":["$","path",null,{"d":"M19 12H5M12 5l-7 7 7 7"}]}],"Previous"]}],["$","span",null,{"className":"nm","children":"Preferences"}]]}],["$","$Lc",null,{"className":"next","href":"/docs/key-bindings-macos/","children":[["$","span",null,{"className":"dir","children":["Next",["$","svg",null,{"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"2","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":true,"children":["$","path",null,{"d":"M5 12h14M12 5l7 7-7 7"}]}]]}],["$","span",null,{"className":"nm","children":"Key bindings (macOS)"}]]}]]}]
+15:["$","footer",null,{"className":"doc-footer","children":[["$","span",null,{"children":"Last reviewed in the develop branch · open source under the GPL-3.0 license."}],["$","a",null,{"className":"edit-link","href":"https://github.com/Bulls1986/Inkiva/edit/develop/packages/website/content/docs/end-user/KEYBINDINGS.md","target":"_blank","rel":"noopener noreferrer","children":[["$","svg",null,{"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"2","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":true,"children":[["$","path",null,{"d":"M12 20h9"}],["$","path",null,{"d":"M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4z"}]]}],"Edit this page on GitHub"]}]]}]
+16:["$","$L22",null,{"entries":[{"id":"default-typora-preset","text":"Default Typora preset","depth":2},{"id":"available-modifiers","text":"Available modifiers","depth":2},{"id":"available-keys","text":"Available keys","depth":2},{"id":"platform-tables","text":"Platform tables","depth":2}]}]
+17:["$","script","script-0",{"src":"/_next/static/chunks/2pqb8ebiqd0wt.js","async":true}]
+18:["$","$L23",null,{"children":["$","$1e",null,{"name":"Next.MetadataOutlet","children":"$@24"}]}]
+21:true
+9:300
+24:null
+9:C
+d:"$undefined"
+8:"$undefined"
+20:"$undefined"
+19:"$undefined"

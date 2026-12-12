@@ -1,0 +1,134 @@
+2:"$Sreact.fragment"
+3:"/_next/static/chunks/0k70hjlo--8kd.js"
+4:"/_next/static/chunks/0sy1g1eblkwcr.js"
+5:I[6015,["$3","$4"],"default"]
+6:I[6606,["$3"],"default"]
+7:I[42776,["$3"],"default"]
+b:"/_next/static/chunks/2pqb8ebiqd0wt.js"
+c:I[83809,["$3","$4","$b"],""]
+11:I[60262,["$3","$4","$b"],"default"]
+12:I[7282,["$3","$4","$b"],"default"]
+1a:"ViewportBoundary"
+1b:I[27821,["$3"],"$1a"]
+1c:"MetadataBoundary"
+1d:I[27821,["$3"],"$1c"]
+1e:"$Sreact.suspense"
+1f:I[55428,["$3"],"IconMark"]
+:HL["/_next/static/chunks/3244xxouzu09n.css","style"]
+9:X
+e:X
+e:C
+10:T43a,{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://www.inkiva.net/docs/installation/#article","headline":"Installation#","description":"Inkiva is a free, open-source WYSIWYG Markdown desktop editor for Windows x64 and macOS on Intel or Apple silicon. Pre-built binaries are published with every stable release on GitHub Releases.","url":"https://www.inkiva.net/docs/installation/","inLanguage":"en-US","isPartOf":{"@id":"https://www.inkiva.net/#website"},"author":{"@id":"https://www.inkiva.net/#organization"},"publisher":{"@id":"https://www.inkiva.net/#organization"},"mainEntityOfPage":{"@id":"https://www.inkiva.net/docs/installation/#page"}},{"@type":"BreadcrumbList","@id":"https://www.inkiva.net/docs/installation/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Inkiva · 墨映","item":"https://www.inkiva.net/"},{"@type":"ListItem","position":2,"name":"Documentation","item":"https://www.inkiva.net/docs/"},{"@type":"ListItem","position":3,"name":"Installation#","item":"https://www.inkiva.net/docs/installation/"}]}]}13:T3760,
+
+<h2 id="windows-x64">Windows x64<a class="anchor" aria-hidden="true" tabindex="-1" href="#windows-x64">#</a></h2>
+<div class="tbl-wrap"><table class="md">
+<thead>
+<tr>
+<th>Artifact</th>
+<th>When to choose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>inkiva-win-x64-&#x3C;version>-setup.exe</span></span></code></span></td>
+<td>Recommended NSIS installer. It creates Start Menu and Desktop shortcuts and registers Markdown files.</td>
+</tr>
+<tr>
+<td><span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>inkiva-win-x64-&#x3C;version>.zip</span></span></code></span></td>
+<td>Portable zip. Extract anywhere and run <span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>inkiva.exe</span></span></code></span>. See <a href="/docs/portable/" class="link">Portable mode</a>.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="macos">macOS<a class="anchor" aria-hidden="true" tabindex="-1" href="#macos">#</a></h2>
+<div class="tbl-wrap"><table class="md">
+<thead>
+<tr>
+<th>Artifact</th>
+<th>When to choose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>inkiva-mac-arm64-&#x3C;version>.dmg</span></span></code></span></td>
+<td>Apple Silicon Macs (M-series).</td>
+</tr>
+<tr>
+<td><span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>inkiva-mac-x64-&#x3C;version>.dmg</span></span></code></span></td>
+<td>Intel Macs.</td>
+</tr>
+<tr>
+<td><span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>inkiva-mac-&#x3C;arch>-&#x3C;version>.zip</span></span></code></span></td>
+<td>Plain zip alternative to the DMG.</td>
+</tr>
+</tbody>
+</table></div>
+<p>Open the DMG and drag Inkiva into your <strong>Applications</strong> folder (<span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>/Applications</span></span></code></span>).</p>
+<p>macOS builds are currently unsigned and not notarized (no Apple Developer ID), so Gatekeeper may block first launch or report the app as damaged. After copying <span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>Inkiva.app</span></span></code></span> to <span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>/Applications</span></span></code></span>, remove the quarantine attribute in Terminal:</p>
+<figure data-rehype-pretty-code-figure=""><div class="code"><div class="code-bar"><span class="lang">sh</span><button class="copy-btn" type="button" data-copy="sudo xattr -r -d com.apple.quarantine /Applications/Inkiva.app" aria-label="Copy code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg><span class="label">Copy</span></button></div><pre tabindex="0" data-language="sh" data-theme="github-dark-dimmed github-light"><code data-language="sh" data-theme="github-dark-dimmed github-light" style="display: grid;"><span data-line=""><span style="--shiki-dark:#F69D50;--shiki-light:#6F42C1">sudo</span><span style="--shiki-dark:#96D0FF;--shiki-light:#032F62"> xattr</span><span style="--shiki-dark:#6CB6FF;--shiki-light:#005CC5"> -r</span><span style="--shiki-dark:#6CB6FF;--shiki-light:#005CC5"> -d</span><span style="--shiki-dark:#96D0FF;--shiki-light:#032F62"> com.apple.quarantine</span><span style="--shiki-dark:#96D0FF;--shiki-light:#032F62"> /Applications/Inkiva.app</span></span></code></pre></div></figure>
+<p>If there are no permission conflicts, <span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>xattr -cr /Applications/Inkiva.app</span></span></code></span> also works.</p>
+<blockquote>
+<p>Note: When macOS only blocks an unidentified developer (and does <strong>not</strong> report the app as damaged), you can alternatively open <strong>System Settings → Privacy &#x26; Security</strong> and click <strong>Open Anyway</strong>. Do not disable Gatekeeper globally.</p>
+</blockquote>
+<h2 id="verify-the-download">Verify the download<a class="anchor" aria-hidden="true" tabindex="-1" href="#verify-the-download">#</a></h2>
+<p>Every stable release publishes SHA-512 updater metadata for Windows and macOS. The release page also contains <span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>SHA256SUMS.txt</span></span></code></span> for the complete artifact set.</p>
+<figure data-rehype-pretty-code-figure=""><div class="code"><div class="code-bar"><span class="lang">sh</span><button class="copy-btn" type="button" data-copy="# macOS example
+shasum -a 512 inkiva-mac-arm64-<version>.dmg" aria-label="Copy code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg><span class="label">Copy</span></button></div><pre tabindex="0" data-language="sh" data-theme="github-dark-dimmed github-light"><code data-language="sh" data-theme="github-dark-dimmed github-light" style="display: grid;"><span data-line=""><span style="--shiki-dark:#768390;--shiki-light:#6A737D"># macOS example</span></span>
+<span data-line=""><span style="--shiki-dark:#F69D50;--shiki-light:#6F42C1">shasum</span><span style="--shiki-dark:#6CB6FF;--shiki-light:#005CC5"> -a</span><span style="--shiki-dark:#6CB6FF;--shiki-light:#005CC5"> 512</span><span style="--shiki-dark:#96D0FF;--shiki-light:#032F62"> inkiva-mac-arm64-</span><span style="--shiki-dark:#F47067;--shiki-light:#D73A49">&#x3C;</span><span style="--shiki-dark:#96D0FF;--shiki-light:#032F62">versio</span><span style="--shiki-dark:#ADBAC7;--shiki-light:#24292E">n</span><span style="--shiki-dark:#F47067;--shiki-light:#D73A49">></span><span style="--shiki-dark:#96D0FF;--shiki-light:#032F62">.dmg</span></span></code></pre></div></figure>
+<p>Compare the result with the matching artifact entry in <span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>latest-mac.yml</span></span></code></span> on the release page. For Windows, use PowerShell:</p>
+<figure data-rehype-pretty-code-figure=""><div class="code"><div class="code-bar"><span class="lang">powershell</span><button class="copy-btn" type="button" data-copy="Get-FileHash .\inkiva-win-x64-<version>-setup.exe -Algorithm SHA512" aria-label="Copy code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg><span class="label">Copy</span></button></div><pre tabindex="0" data-language="powershell" data-theme="github-dark-dimmed github-light"><code data-language="powershell" data-theme="github-dark-dimmed github-light" style="display: grid;"><span data-line=""><span style="--shiki-dark:#6CB6FF;--shiki-light:#005CC5">Get-FileHash</span><span style="--shiki-dark:#ADBAC7;--shiki-light:#24292E"> .\inkiva</span><span style="--shiki-dark:#F47067;--shiki-light:#D73A49">-</span><span style="--shiki-dark:#ADBAC7;--shiki-light:#24292E">win</span><span style="--shiki-dark:#F47067;--shiki-light:#D73A49">-</span><span style="--shiki-dark:#ADBAC7;--shiki-light:#24292E">x64</span><span style="--shiki-dark:#F47067;--shiki-light:#D73A49">-&#x3C;</span><span style="--shiki-dark:#ADBAC7;--shiki-light:#24292E">version</span><span style="--shiki-dark:#F47067;--shiki-light:#D73A49">>-</span><span style="--shiki-dark:#6CB6FF;--shiki-light:#005CC5">setup.exe</span><span style="--shiki-dark:#F47067;--shiki-light:#D73A49"> -</span><span style="--shiki-dark:#ADBAC7;--shiki-light:#24292E">Algorithm SHA512</span></span></code></pre></div></figure>
+<h2 id="build-from-source">Build from source<a class="anchor" aria-hidden="true" tabindex="-1" href="#build-from-source">#</a></h2>
+<p>If you want to track <span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>develop</span></span></code></span>, contribute, or build locally, see the <a href="/docs/dev/build/" class="link">Build instructions</a>:</p>
+<figure data-rehype-pretty-code-figure=""><div class="code"><div class="code-bar"><span class="lang">sh</span><button class="copy-btn" type="button" data-copy="git clone https://github.com/Bulls1986/Inkiva.git
+cd inkiva
+pnpm install
+pnpm run build" aria-label="Copy code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg><span class="label">Copy</span></button></div><pre tabindex="0" data-language="sh" data-theme="github-dark-dimmed github-light"><code data-language="sh" data-theme="github-dark-dimmed github-light" style="display: grid;"><span data-line=""><span style="--shiki-dark:#F69D50;--shiki-light:#6F42C1">git</span><span style="--shiki-dark:#96D0FF;--shiki-light:#032F62"> clone</span><span style="--shiki-dark:#96D0FF;--shiki-light:#032F62"> https://github.com/Bulls1986/Inkiva.git</span></span>
+<span data-line=""><span style="--shiki-dark:#6CB6FF;--shiki-light:#005CC5">cd</span><span style="--shiki-dark:#96D0FF;--shiki-light:#032F62"> inkiva</span></span>
+<span data-line=""><span style="--shiki-dark:#F69D50;--shiki-light:#6F42C1">pnpm</span><span style="--shiki-dark:#96D0FF;--shiki-light:#032F62"> install</span></span>
+<span data-line=""><span style="--shiki-dark:#F69D50;--shiki-light:#6F42C1">pnpm</span><span style="--shiki-dark:#96D0FF;--shiki-light:#032F62"> run</span><span style="--shiki-dark:#96D0FF;--shiki-light:#032F62"> build</span></span></code></pre></div></figure>
+<p>Output installers land in the repository's <span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>dist/</span></span></code></span> folder.</p>
+<h2 id="updating">Updating<a class="anchor" aria-hidden="true" tabindex="-1" href="#updating">#</a></h2>
+<p>Inkiva checks for updates on launch and displays update status in a compact status-bar update pill and under the <strong>Help</strong> menu. When an update is available, a non-blocking update card appears at the top right with download progress, ready-to-restart action, and stall/error recovery controls:</p>
+<ul>
+<li><strong>Windows</strong>: Supports in-app installer updates (portable installs on Windows must still be updated by downloading the new zip).</li>
+<li><strong>macOS</strong>: When installed in a writable <span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>/Applications/Inkiva.app</span></span></code></span>, supports SHA-256 verified in-app overwrite updates and safe restart with unsaved-document protection. If launched from a read-only DMG, App Translocation, or non-writable folder, it falls back to manual download guidance. Note that <strong>initial fresh installations</strong> of unsigned macOS builds still require running <span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>xattr</span></span></code></span> once as described above.</li>
+</ul>
+<h2 id="uninstall">Uninstall<a class="anchor" aria-hidden="true" tabindex="-1" href="#uninstall">#</a></h2>
+<div class="tbl-wrap"><table class="md">
+<thead>
+<tr>
+<th>Platform</th>
+<th>How</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Windows</td>
+<td><strong>Settings → Apps</strong>, or run the bundled <span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>Uninstall Inkiva.exe</span></span></code></span>.</td>
+</tr>
+<tr>
+<td>macOS</td>
+<td>Drag <strong>Inkiva.app</strong> to the Trash. Optionally also remove <span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>~/Library/Application Support/inkiva</span></span></code></span>.</td>
+</tr>
+</tbody>
+</table></div>
+<p>To remove Inkiva's user data as well, see the <a href="/docs/application-data-directory/" class="link">application data directory</a>.</p>
+<h2 id="compare-inkiva-with-other-markdown-editors">Compare Inkiva with other Markdown editors<a class="anchor" aria-hidden="true" tabindex="-1" href="#compare-inkiva-with-other-markdown-editors">#</a></h2>
+<p>If you are choosing between Inkiva, Typora and MarkText, read the <a href="/compare/typora/" class="link">Typora vs MarkText vs Inkiva comparison</a> or the focused <a href="/compare/marktext/" class="link">Inkiva vs MarkText guide</a> for differences in license, platform support, navigation, local history, and export.</p>f:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"docs-shell","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$10"}}],["$","$L11",null,{"activeTab":"user","activeHref":"/docs/installation/"}],["$","main",null,{"className":"doc-main","children":[["$","$L12",null,{}],["$","article",null,{"className":"doc-article","lang":"en","children":[["$","nav",null,{"className":"breadcrumb","aria-label":"Breadcrumb","children":[["$","$Lc",null,{"href":"/docs/introduction/","children":"User docs"}],["$","span",null,{"className":"sep","children":"/"}],["$","span",null,{"className":"cur","children":"Quick start"}],["$","span",null,{"className":"sep","children":"/"}],["$","span",null,{"className":"cur","children":"Installation"}]]}],["$","div",null,{"className":"doc-eyebrow","children":"User documentation"}],["$","h1",null,{"className":"art-title","children":"Installation#"}],["$","p",null,{"className":"art-lead","children":"Inkiva is a free, open-source WYSIWYG Markdown desktop editor for Windows x64 and macOS on Intel or Apple silicon. Pre-built binaries are published with every stable release on GitHub Releases."}],["$","div",null,{"className":"prose","dangerouslySetInnerHTML":{"__html":"$13"}}],"$L14","$L15"]}]]}],"$L16"]}],["$L17"],"$L18"]}],"p":"$@19","v":null,"s":"$9"}}]]
+a:[["children",{"s":{"n":"slug","t":"c","k":"installation","s":[]},"h":131168,"d":{"r":["$","$2","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}],"notFound":[["$","main",null,{"className":"doc-main doc-notfound","children":["$","article",null,{"className":"doc-article","children":[["$","div",null,{"className":"doc-eyebrow","children":"404"}],["$","h1",null,{"className":"art-title","children":"Page not found"}],["$","p",null,{"className":"art-lead","children":["The page you're looking for has moved or never existed. Try the documentation home, or press ",["$","code",null,{"className":"inline","children":"⌘K"}]," to search."]}],["$","p",null,{"children":["$","$Lc",null,{"className":"doc-cta","href":"/docs/introduction/","children":["Back to ","Introduction"]}]}]]}]}],[]]}]]}],"p":"$@d","v":"$e","s":"$9"},"c":"$Qf"}]]
+1:[["children",{"s":"docs","h":262208,"d":{"r":["$","$2","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3244xxouzu09n.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/0sy1g1eblkwcr.js","async":true}]],[["$","div",null,{"className":"bg-fx"}],["$","div",null,{"className":"bg-grid"}],["$","$L5",null,{"children":["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]}]]]}],"p":"$@8","v":null,"s":"$9"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":262160,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1b",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#0b63e5"}]]}],["$","$L1d",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1e",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Download Inkiva Markdown Editor for Windows and macOS · Inkiva Docs"}],["$","meta","1",{"name":"description","content":"Download the free Inkiva WYSIWYG Markdown editor for Windows 10/11 x64 and macOS Intel/Apple silicon. Choose an installer, portable ZIP or DMG."}],["$","meta","2",{"name":"application-name","content":"Inkiva · 墨映"}],["$","link","3",{"rel":"author","href":"https://github.com/Bulls1986"}],["$","meta","4",{"name":"author","content":"Bulls1986"}],["$","meta","5",{"name":"keywords","content":"markdown editor,document-first Markdown,CommonMark,GitHub Flavored Markdown,GFM,KaTeX,Mermaid,PlantUML,Electron,macOS,Windows,Apple silicon"}],["$","meta","6",{"name":"creator","content":"Bulls1986"}],["$","link","7",{"rel":"canonical","href":"https://www.inkiva.net/docs/installation/"}],["$","link","8",{"rel":"alternate","hrefLang":"en-US","href":"https://www.inkiva.net/docs/installation/"}],["$","link","9",{"rel":"alternate","hrefLang":"zh-CN","href":"https://www.inkiva.net/docs/zh-CN/installation/"}],["$","meta","10",{"property":"og:title","content":"Download Inkiva Markdown Editor for Windows and macOS · Inkiva Docs"}],["$","meta","11",{"property":"og:description","content":"Download the free Inkiva WYSIWYG Markdown editor for Windows 10/11 x64 and macOS Intel/Apple silicon. Choose an installer, portable ZIP or DMG."}],["$","meta","12",{"property":"og:url","content":"https://www.inkiva.net/docs/installation/"}],["$","meta","13",{"property":"og:site_name","content":"Inkiva · 墨映"}],["$","meta","14",{"property":"og:locale","content":"en_US"}],["$","meta","15",{"property":"og:image","content":"https://www.inkiva.net/assets/inkiva-og.png"}],["$","meta","16",{"property":"og:image:width","content":"1200"}],["$","meta","17",{"property":"og:image:height","content":"630"}],["$","meta","18",{"property":"og:image:alt","content":"Inkiva Markdown Editor — document-first WYSIWYG Markdown editing"}],["$","meta","19",{"property":"og:type","content":"article"}],["$","meta","20",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","21",{"name":"twitter:title","content":"Download Inkiva Markdown Editor for Windows and macOS · Inkiva Docs"}],["$","meta","22",{"name":"twitter:description","content":"Download the free Inkiva WYSIWYG Markdown editor for Windows 10/11 x64 and macOS Intel/Apple silicon. Choose an installer, portable ZIP or DMG."}],["$","meta","23",{"name":"twitter:image","content":"https://www.inkiva.net/assets/inkiva-og.png"}],["$","meta","24",{"name":"twitter:image:alt","content":"Inkiva Markdown Editor — document-first WYSIWYG Markdown editing"}],["$","meta","25",{"name":"twitter:image:width","content":"1200"}],["$","meta","26",{"name":"twitter:image:height","content":"630"}],["$","link","27",{"rel":"icon","href":"/favicon.png"}],["$","$L1f","28",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@20","v":null,"s":"$9"}},"u":"$@21","b":"oheCMxgF6xKU-f-CTVHZj"}
+22:I[22570,["$3","$4","$b"],"default"]
+23:I[27821,["$3"],"OutletBoundary"]
+14:["$","nav",null,{"className":"pager","aria-label":"Previous / next page","children":[["$","$Lc",null,{"className":"prev","href":"/docs/introduction/","children":[["$","span",null,{"className":"dir","children":[["$","svg",null,{"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"2","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":true,"children":["$","path",null,{"d":"M19 12H5M12 5l-7 7 7 7"}]}],"Previous"]}],["$","span",null,{"className":"nm","children":"Introduction"}]]}],["$","$Lc",null,{"className":"next","href":"/docs/basics/","children":[["$","span",null,{"className":"dir","children":["Next",["$","svg",null,{"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"2","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":true,"children":["$","path",null,{"d":"M5 12h14M12 5l7 7-7 7"}]}]]}],["$","span",null,{"className":"nm","children":"Basics"}]]}]]}]
+15:["$","footer",null,{"className":"doc-footer","children":[["$","span",null,{"children":"Last reviewed in the develop branch · open source under the GPL-3.0 license."}],["$","a",null,{"className":"edit-link","href":"https://github.com/Bulls1986/Inkiva/edit/develop/packages/website/content/docs/end-user/INSTALLATION.md","target":"_blank","rel":"noopener noreferrer","children":[["$","svg",null,{"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"2","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":true,"children":[["$","path",null,{"d":"M12 20h9"}],["$","path",null,{"d":"M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4z"}]]}],"Edit this page on GitHub"]}]]}]
+16:["$","$L22",null,{"entries":[{"id":"windows-x64","text":"Windows x64","depth":2},{"id":"macos","text":"macOS","depth":2},{"id":"verify-the-download","text":"Verify the download","depth":2},{"id":"build-from-source","text":"Build from source","depth":2},{"id":"updating","text":"Updating","depth":2},{"id":"uninstall","text":"Uninstall","depth":2},{"id":"compare-inkiva-with-other-markdown-editors","text":"Compare Inkiva with other Markdown editors","depth":2}]}]
+17:["$","script","script-0",{"src":"/_next/static/chunks/2pqb8ebiqd0wt.js","async":true}]
+18:["$","$L23",null,{"children":["$","$1e",null,{"name":"Next.MetadataOutlet","children":"$@24"}]}]
+21:true
+9:300
+24:null
+9:C
+d:"$undefined"
+8:"$undefined"
+20:"$undefined"
+19:"$undefined"

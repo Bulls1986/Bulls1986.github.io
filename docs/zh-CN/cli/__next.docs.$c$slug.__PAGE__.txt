@@ -1,0 +1,103 @@
+2:"$Sreact.fragment"
+3:"/_next/static/chunks/0k70hjlo--8kd.js"
+4:"/_next/static/chunks/0sy1g1eblkwcr.js"
+5:I[6015,["$3","$4"],"default"]
+6:I[6606,["$3"],"default"]
+7:I[42776,["$3"],"default"]
+b:"/_next/static/chunks/2pqb8ebiqd0wt.js"
+c:I[83809,["$3","$4","$b"],""]
+10:I[60262,["$3","$4","$b"],"default"]
+11:I[7282,["$3","$4","$b"],"default"]
+19:"ViewportBoundary"
+1a:I[27821,["$3"],"$19"]
+1b:"MetadataBoundary"
+1c:I[27821,["$3"],"$1b"]
+1d:"$Sreact.suspense"
+1e:I[55428,["$3"],"IconMark"]
+:HL["/_next/static/chunks/3244xxouzu09n.css","style"]
+9:X
+e:X
+e:C
+12:T1d61,
+
+<div class="tbl-wrap"><table class="md">
+<thead>
+<tr>
+<th>参数</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>--debug</span></span></code></span></td>
+<td>启用调试</td>
+</tr>
+<tr>
+<td><span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>--safe</span></span></code></span></td>
+<td>忽略插件和部分用户配置</td>
+</tr>
+<tr>
+<td><span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>-n</span></span></code></span>、<span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>--new-window</span></span></code></span></td>
+<td>在新窗口打开</td>
+</tr>
+<tr>
+<td><span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>-w</span></span></code></span>、<span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>--wait</span></span></code></span></td>
+<td>阻塞等待文档关闭后再退出（可用作 <span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>$EDITOR</span></span></code></span>）</td>
+</tr>
+<tr>
+<td><span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>--from-clipboard</span></span></code></span></td>
+<td>将剪贴板内容作为未命名草稿立即打开</td>
+</tr>
+<tr>
+<td><span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>-</span></span></code></span></td>
+<td>从标准输入（<span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>stdin</span></span></code></span>）读取 Markdown（如 <span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>claude -p "draft" | inkiva -</span></span></code></span>）</td>
+</tr>
+<tr>
+<td><span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>--user-data-dir</span></span></code></span></td>
+<td>指定应用数据目录</td>
+</tr>
+<tr>
+<td><span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>--disable-gpu</span></span></code></span></td>
+<td>关闭 GPU 硬件加速</td>
+</tr>
+<tr>
+<td><span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>--disable-spellcheck</span></span></code></span></td>
+<td>本次运行关闭拼写检查</td>
+</tr>
+<tr>
+<td><span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>--version</span></span></code></span></td>
+<td>显示版本</td>
+</tr>
+<tr>
+<td><span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>-h</span></span></code></span>、<span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>--help</span></span></code></span></td>
+<td>帮助</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="一键安装到-path">一键安装到 PATH<a class="anchor" aria-hidden="true" tabindex="-1" href="#一键安装到-path">#</a></h2>
+<p>在 Windows 与 macOS 上，可通过 <strong>偏好设置 → 通用</strong>、命令面板或 <strong>Help</strong> 菜单一键安装 / 卸载 <span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>inkiva</span></span></code></span> 命令并实时检测状态（不支持的 Linux 构建会自动隐藏该入口）：</p>
+<ul>
+<li><strong>macOS</strong>：安装前若从只读 DMG 或 App Translocation 路径启动，应用会提示先将 <span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>Inkiva.app</span></span></code></span> 拖入 <span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>/Applications</span></span></code></span> 目录。</li>
+<li><strong>Windows</strong>：在 <span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>%LOCALAPPDATA%\Inkiva\bin</span></span></code></span> 生成用户级 <span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>inkiva.cmd</span></span></code></span> shim 并写入用户 <span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>PATH</span></span></code></span>，无需管理员权限。</li>
+</ul>
+<p>如需在 macOS 手动配置，也可在 shell 中添加 <span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>alias</span></span></code></span>（<span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>alias inkiva="/Applications/Inkiva.app/Contents/MacOS/Inkiva"</span></span></code></span>）或直接调用：</p>
+<figure data-rehype-pretty-code-figure=""><div class="code"><div class="code-bar"><span class="lang">sh</span><button class="copy-btn" type="button" data-copy="/Applications/Inkiva.app/Contents/MacOS/Inkiva --version" aria-label="Copy code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg><span class="label">Copy</span></button></div><pre tabindex="0" data-language="sh" data-theme="github-dark-dimmed github-light"><code data-language="sh" data-theme="github-dark-dimmed github-light" style="display: grid;"><span data-line=""><span style="--shiki-dark:#F69D50;--shiki-light:#6F42C1">/Applications/Inkiva.app/Contents/MacOS/Inkiva</span><span style="--shiki-dark:#6CB6FF;--shiki-light:#005CC5"> --version</span></span></code></pre></div></figure>
+<p>更多参数及平台限制见<a href="https://www.inkiva.net/docs/cli/" class="link">英文命令行说明</a>。</p>f:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"docs-shell","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"TechArticle\",\"@id\":\"https://www.inkiva.net/docs/zh-CN/cli/#article\",\"headline\":\"命令行界面#\",\"description\":\"Inkiva 可通过已安装的应用可执行文件和命令行参数打开本地 Markdown 文件或文件夹，并支持 file.md:line 或 file.md:line:col（例如 inkiva README.md:42:5）直接打开并定位到指定行与列（目标文件不存在时会安全回退）。常见选项：\",\"url\":\"https://www.inkiva.net/docs/zh-CN/cli/\",\"inLanguage\":\"zh-CN\",\"isPartOf\":{\"@id\":\"https://www.inkiva.net/#website\"},\"author\":{\"@id\":\"https://www.inkiva.net/#organization\"},\"publisher\":{\"@id\":\"https://www.inkiva.net/#organization\"},\"mainEntityOfPage\":{\"@id\":\"https://www.inkiva.net/docs/zh-CN/cli/#page\"}},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://www.inkiva.net/docs/zh-CN/cli/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Inkiva · 墨映\",\"item\":\"https://www.inkiva.net/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Documentation\",\"item\":\"https://www.inkiva.net/docs/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"命令行界面#\",\"item\":\"https://www.inkiva.net/docs/zh-CN/cli/\"}]}]}"}}],["$","$L10",null,{"activeTab":"zh","activeHref":"/docs/zh-CN/cli/"}],["$","main",null,{"className":"doc-main","children":[["$","$L11",null,{}],["$","article",null,{"className":"doc-article","lang":"zh-CN","children":[["$","nav",null,{"className":"breadcrumb","aria-label":"Breadcrumb","children":[["$","$Lc",null,{"href":"/docs/zh-CN/introduction/","children":"中文使用手册"}],["$","span",null,{"className":"sep","children":"/"}],["$","span",null,{"className":"cur","children":"配置与快捷键"}],["$","span",null,{"className":"sep","children":"/"}],["$","span",null,{"className":"cur","children":"命令行"}]]}],["$","div",null,{"className":"doc-eyebrow","children":"中文使用手册"}],["$","h1",null,{"className":"art-title","children":"命令行界面#"}],["$","p",null,{"className":"art-lead","children":"Inkiva 可通过已安装的应用可执行文件和命令行参数打开本地 Markdown 文件或文件夹，并支持 file.md:line 或 file.md:line:col（例如 inkiva README.md:42:5）直接打开并定位到指定行与列（目标文件不存在时会安全回退）。常见选项："}],["$","div",null,{"className":"prose","dangerouslySetInnerHTML":{"__html":"$12"}}],"$L13","$L14"]}]]}],"$L15"]}],["$L16"],"$L17"]}],"p":"$@18","v":null,"s":"$9"}}]]
+a:[["children",{"s":{"n":"slug","t":"c","k":"zh-CN/cli","s":[]},"h":131168,"d":{"r":["$","$2","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}],"notFound":[["$","main",null,{"className":"doc-main doc-notfound","children":["$","article",null,{"className":"doc-article","children":[["$","div",null,{"className":"doc-eyebrow","children":"404"}],["$","h1",null,{"className":"art-title","children":"Page not found"}],["$","p",null,{"className":"art-lead","children":["The page you're looking for has moved or never existed. Try the documentation home, or press ",["$","code",null,{"className":"inline","children":"⌘K"}]," to search."]}],["$","p",null,{"children":["$","$Lc",null,{"className":"doc-cta","href":"/docs/introduction/","children":["Back to ","Introduction"]}]}]]}]}],[]]}]]}],"p":"$@d","v":"$e","s":"$9"},"c":"$Qf"}]]
+1:[["children",{"s":"docs","h":262208,"d":{"r":["$","$2","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3244xxouzu09n.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/0sy1g1eblkwcr.js","async":true}]],[["$","div",null,{"className":"bg-fx"}],["$","div",null,{"className":"bg-grid"}],["$","$L5",null,{"children":["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]}]]]}],"p":"$@8","v":null,"s":"$9"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":262160,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1a",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#0b63e5"}]]}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1d",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"命令行 · Inkiva Docs"}],["$","meta","1",{"name":"description","content":"启动参数和帮助"}],["$","meta","2",{"name":"application-name","content":"Inkiva · 墨映"}],["$","link","3",{"rel":"author","href":"https://github.com/Bulls1986"}],["$","meta","4",{"name":"author","content":"Bulls1986"}],["$","meta","5",{"name":"keywords","content":"markdown editor,document-first Markdown,CommonMark,GitHub Flavored Markdown,GFM,KaTeX,Mermaid,PlantUML,Electron,macOS,Windows,Apple silicon"}],["$","meta","6",{"name":"creator","content":"Bulls1986"}],["$","link","7",{"rel":"canonical","href":"https://www.inkiva.net/docs/zh-CN/cli/"}],["$","link","8",{"rel":"alternate","hrefLang":"en-US","href":"https://www.inkiva.net/docs/cli/"}],["$","link","9",{"rel":"alternate","hrefLang":"zh-CN","href":"https://www.inkiva.net/docs/zh-CN/cli/"}],["$","meta","10",{"property":"og:title","content":"命令行 · Inkiva Docs"}],["$","meta","11",{"property":"og:description","content":"启动参数和帮助"}],["$","meta","12",{"property":"og:url","content":"https://www.inkiva.net/docs/zh-CN/cli/"}],["$","meta","13",{"property":"og:site_name","content":"Inkiva · 墨映"}],["$","meta","14",{"property":"og:locale","content":"zh_CN"}],["$","meta","15",{"property":"og:image","content":"https://www.inkiva.net/assets/inkiva-og.png"}],["$","meta","16",{"property":"og:image:width","content":"1200"}],["$","meta","17",{"property":"og:image:height","content":"630"}],["$","meta","18",{"property":"og:image:alt","content":"Inkiva Markdown Editor — document-first WYSIWYG Markdown editing"}],["$","meta","19",{"property":"og:type","content":"article"}],["$","meta","20",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","21",{"name":"twitter:title","content":"命令行 · Inkiva Docs"}],["$","meta","22",{"name":"twitter:description","content":"启动参数和帮助"}],["$","meta","23",{"name":"twitter:image","content":"https://www.inkiva.net/assets/inkiva-og.png"}],["$","meta","24",{"name":"twitter:image:alt","content":"Inkiva Markdown Editor — document-first WYSIWYG Markdown editing"}],["$","meta","25",{"name":"twitter:image:width","content":"1200"}],["$","meta","26",{"name":"twitter:image:height","content":"630"}],["$","link","27",{"rel":"icon","href":"/favicon.png"}],["$","$L1e","28",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1f","v":null,"s":"$9"}},"u":"$@20","b":"oheCMxgF6xKU-f-CTVHZj"}
+21:I[22570,["$3","$4","$b"],"default"]
+22:I[27821,["$3"],"OutletBoundary"]
+13:["$","nav",null,{"className":"pager","aria-label":"Previous / next page","children":[["$","$Lc",null,{"className":"prev","href":"/docs/zh-CN/environment-variables/","children":[["$","span",null,{"className":"dir","children":[["$","svg",null,{"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"2","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":true,"children":["$","path",null,{"d":"M19 12H5M12 5l-7 7 7 7"}]}],"Previous"]}],["$","span",null,{"className":"nm","children":"环境变量"}]]}],["$","$Lc",null,{"className":"next","href":"/docs/zh-CN/export/","children":[["$","span",null,{"className":"dir","children":["Next",["$","svg",null,{"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"2","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":true,"children":["$","path",null,{"d":"M5 12h14M12 5l7 7-7 7"}]}]]}],["$","span",null,{"className":"nm","children":"导出与打印"}]]}]]}]
+14:["$","footer",null,{"className":"doc-footer","children":[["$","span",null,{"children":"以 develop 分支为准 · GPL-3.0 开源许可证"}],["$","a",null,{"className":"edit-link","href":"https://github.com/Bulls1986/Inkiva/edit/develop/packages/website/content/docs/zh-CN/cli.md","target":"_blank","rel":"noopener noreferrer","children":[["$","svg",null,{"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"2","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":true,"children":[["$","path",null,{"d":"M12 20h9"}],["$","path",null,{"d":"M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4z"}]]}],"在 GitHub 编辑此页面"]}]]}]
+15:["$","$L21",null,{"entries":[{"id":"一键安装到-path","text":"一键安装到 PATH","depth":2}]}]
+16:["$","script","script-0",{"src":"/_next/static/chunks/2pqb8ebiqd0wt.js","async":true}]
+17:["$","$L22",null,{"children":["$","$1d",null,{"name":"Next.MetadataOutlet","children":"$@23"}]}]
+20:true
+9:300
+23:null
+9:C
+d:"$undefined"
+8:"$undefined"
+1f:"$undefined"
+18:"$undefined"

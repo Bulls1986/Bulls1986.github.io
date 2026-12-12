@@ -1,0 +1,72 @@
+2:"$Sreact.fragment"
+3:"/_next/static/chunks/0k70hjlo--8kd.js"
+4:"/_next/static/chunks/0sy1g1eblkwcr.js"
+5:I[6015,["$3","$4"],"default"]
+6:I[6606,["$3"],"default"]
+7:I[42776,["$3"],"default"]
+b:"/_next/static/chunks/2pqb8ebiqd0wt.js"
+c:I[83809,["$3","$4","$b"],""]
+10:I[60262,["$3","$4","$b"],"default"]
+11:I[7282,["$3","$4","$b"],"default"]
+19:"ViewportBoundary"
+1a:I[27821,["$3"],"$19"]
+1b:"MetadataBoundary"
+1c:I[27821,["$3"],"$1b"]
+1d:"$Sreact.suspense"
+1e:I[55428,["$3"],"IconMark"]
+:HL["/_next/static/chunks/3244xxouzu09n.css","style"]
+9:X
+e:X
+e:C
+12:T82d,
+
+<div class="tbl-wrap"><table class="md">
+<thead>
+<tr>
+<th>变量</th>
+<th>用途</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>INKIVA_DEBUG</span></span></code></span></td>
+<td>启用调试模式</td>
+</tr>
+<tr>
+<td><span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>INKIVA_DEBUG_KEYBOARD</span></span></code></span></td>
+<td>调试时显示更详细的按键信息</td>
+</tr>
+<tr>
+<td><span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>INKIVA_ERROR_INTERACTION</span></span></code></span></td>
+<td>不显示错误反馈对话框</td>
+</tr>
+<tr>
+<td><span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>INKIVA_PANDOC</span></span></code></span></td>
+<td>覆盖 Pandoc 可执行文件路径</td>
+</tr>
+<tr>
+<td><span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>INKIVA_RIPGREP_PATH</span></span></code></span></td>
+<td>覆盖内置 ripgrep 程序位置</td>
+</tr>
+</tbody>
+</table></div>
+<p>开发环境还包含 <span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>INKIVA_EXIT_ON_ERROR</span></span></code></span> 等变量；<span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>INKIVA_IS_STABLE</span></span></code></span> 属于内部发布识别用途，普通用户不要自行设置。</p>
+<p>详见<a href="https://www.inkiva.net/docs/environment-variables/" class="link">英文环境变量说明</a>。</p>f:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"docs-shell","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"TechArticle\",\"@id\":\"https://www.inkiva.net/docs/zh-CN/environment-variables/#article\",\"headline\":\"环境变量#\",\"description\":\"Inkiva 提供少量环境变量用于排查问题或覆盖部分工具路径。一般用户通常不需要设置这些参数。\",\"url\":\"https://www.inkiva.net/docs/zh-CN/environment-variables/\",\"inLanguage\":\"zh-CN\",\"isPartOf\":{\"@id\":\"https://www.inkiva.net/#website\"},\"author\":{\"@id\":\"https://www.inkiva.net/#organization\"},\"publisher\":{\"@id\":\"https://www.inkiva.net/#organization\"},\"mainEntityOfPage\":{\"@id\":\"https://www.inkiva.net/docs/zh-CN/environment-variables/#page\"}},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://www.inkiva.net/docs/zh-CN/environment-variables/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Inkiva · 墨映\",\"item\":\"https://www.inkiva.net/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Documentation\",\"item\":\"https://www.inkiva.net/docs/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"环境变量#\",\"item\":\"https://www.inkiva.net/docs/zh-CN/environment-variables/\"}]}]}"}}],["$","$L10",null,{"activeTab":"zh","activeHref":"/docs/zh-CN/environment-variables/"}],["$","main",null,{"className":"doc-main","children":[["$","$L11",null,{}],["$","article",null,{"className":"doc-article","lang":"zh-CN","children":[["$","nav",null,{"className":"breadcrumb","aria-label":"Breadcrumb","children":[["$","$Lc",null,{"href":"/docs/zh-CN/introduction/","children":"中文使用手册"}],["$","span",null,{"className":"sep","children":"/"}],["$","span",null,{"className":"cur","children":"配置与快捷键"}],["$","span",null,{"className":"sep","children":"/"}],["$","span",null,{"className":"cur","children":"环境变量"}]]}],["$","div",null,{"className":"doc-eyebrow","children":"中文使用手册"}],["$","h1",null,{"className":"art-title","children":"环境变量#"}],["$","p",null,{"className":"art-lead","children":"Inkiva 提供少量环境变量用于排查问题或覆盖部分工具路径。一般用户通常不需要设置这些参数。"}],["$","div",null,{"className":"prose","dangerouslySetInnerHTML":{"__html":"$12"}}],"$L13","$L14"]}]]}],"$L15"]}],["$L16"],"$L17"]}],"p":"$@18","v":null,"s":"$9"}}]]
+a:[["children",{"s":{"n":"slug","t":"c","k":"zh-CN/environment-variables","s":[]},"h":131168,"d":{"r":["$","$2","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}],"notFound":[["$","main",null,{"className":"doc-main doc-notfound","children":["$","article",null,{"className":"doc-article","children":[["$","div",null,{"className":"doc-eyebrow","children":"404"}],["$","h1",null,{"className":"art-title","children":"Page not found"}],["$","p",null,{"className":"art-lead","children":["The page you're looking for has moved or never existed. Try the documentation home, or press ",["$","code",null,{"className":"inline","children":"⌘K"}]," to search."]}],["$","p",null,{"children":["$","$Lc",null,{"className":"doc-cta","href":"/docs/introduction/","children":["Back to ","Introduction"]}]}]]}]}],[]]}]]}],"p":"$@d","v":"$e","s":"$9"},"c":"$Qf"}]]
+1:[["children",{"s":"docs","h":262208,"d":{"r":["$","$2","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3244xxouzu09n.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/0sy1g1eblkwcr.js","async":true}]],[["$","div",null,{"className":"bg-fx"}],["$","div",null,{"className":"bg-grid"}],["$","$L5",null,{"children":["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]}]]]}],"p":"$@8","v":null,"s":"$9"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":262160,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1a",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#0b63e5"}]]}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1d",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"环境变量 · Inkiva Docs"}],["$","meta","1",{"name":"description","content":"调试与工具覆盖参数"}],["$","meta","2",{"name":"application-name","content":"Inkiva · 墨映"}],["$","link","3",{"rel":"author","href":"https://github.com/Bulls1986"}],["$","meta","4",{"name":"author","content":"Bulls1986"}],["$","meta","5",{"name":"keywords","content":"markdown editor,document-first Markdown,CommonMark,GitHub Flavored Markdown,GFM,KaTeX,Mermaid,PlantUML,Electron,macOS,Windows,Apple silicon"}],["$","meta","6",{"name":"creator","content":"Bulls1986"}],["$","link","7",{"rel":"canonical","href":"https://www.inkiva.net/docs/zh-CN/environment-variables/"}],["$","link","8",{"rel":"alternate","hrefLang":"en-US","href":"https://www.inkiva.net/docs/environment-variables/"}],["$","link","9",{"rel":"alternate","hrefLang":"zh-CN","href":"https://www.inkiva.net/docs/zh-CN/environment-variables/"}],["$","meta","10",{"property":"og:title","content":"环境变量 · Inkiva Docs"}],["$","meta","11",{"property":"og:description","content":"调试与工具覆盖参数"}],["$","meta","12",{"property":"og:url","content":"https://www.inkiva.net/docs/zh-CN/environment-variables/"}],["$","meta","13",{"property":"og:site_name","content":"Inkiva · 墨映"}],["$","meta","14",{"property":"og:locale","content":"zh_CN"}],["$","meta","15",{"property":"og:image","content":"https://www.inkiva.net/assets/inkiva-og.png"}],["$","meta","16",{"property":"og:image:width","content":"1200"}],["$","meta","17",{"property":"og:image:height","content":"630"}],["$","meta","18",{"property":"og:image:alt","content":"Inkiva Markdown Editor — document-first WYSIWYG Markdown editing"}],["$","meta","19",{"property":"og:type","content":"article"}],["$","meta","20",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","21",{"name":"twitter:title","content":"环境变量 · Inkiva Docs"}],["$","meta","22",{"name":"twitter:description","content":"调试与工具覆盖参数"}],["$","meta","23",{"name":"twitter:image","content":"https://www.inkiva.net/assets/inkiva-og.png"}],["$","meta","24",{"name":"twitter:image:alt","content":"Inkiva Markdown Editor — document-first WYSIWYG Markdown editing"}],["$","meta","25",{"name":"twitter:image:width","content":"1200"}],["$","meta","26",{"name":"twitter:image:height","content":"630"}],["$","link","27",{"rel":"icon","href":"/favicon.png"}],["$","$L1e","28",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1f","v":null,"s":"$9"}},"u":"$@20","b":"oheCMxgF6xKU-f-CTVHZj"}
+21:I[22570,["$3","$4","$b"],"default"]
+22:I[27821,["$3"],"OutletBoundary"]
+13:["$","nav",null,{"className":"pager","aria-label":"Previous / next page","children":[["$","$Lc",null,{"className":"prev","href":"/docs/zh-CN/application-data-directory/","children":[["$","span",null,{"className":"dir","children":[["$","svg",null,{"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"2","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":true,"children":["$","path",null,{"d":"M19 12H5M12 5l-7 7 7 7"}]}],"Previous"]}],["$","span",null,{"className":"nm","children":"应用数据目录"}]]}],["$","$Lc",null,{"className":"next","href":"/docs/zh-CN/cli/","children":[["$","span",null,{"className":"dir","children":["Next",["$","svg",null,{"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"2","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":true,"children":["$","path",null,{"d":"M5 12h14M12 5l7 7-7 7"}]}]]}],["$","span",null,{"className":"nm","children":"命令行"}]]}]]}]
+14:["$","footer",null,{"className":"doc-footer","children":[["$","span",null,{"children":"以 develop 分支为准 · GPL-3.0 开源许可证"}],["$","a",null,{"className":"edit-link","href":"https://github.com/Bulls1986/Inkiva/edit/develop/packages/website/content/docs/zh-CN/environment-variables.md","target":"_blank","rel":"noopener noreferrer","children":[["$","svg",null,{"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"2","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":true,"children":[["$","path",null,{"d":"M12 20h9"}],["$","path",null,{"d":"M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4z"}]]}],"在 GitHub 编辑此页面"]}]]}]
+15:["$","$L21",null,{"entries":[]}]
+16:["$","script","script-0",{"src":"/_next/static/chunks/2pqb8ebiqd0wt.js","async":true}]
+17:["$","$L22",null,{"children":["$","$1d",null,{"name":"Next.MetadataOutlet","children":"$@23"}]}]
+20:true
+9:300
+23:null
+9:C
+d:"$undefined"
+8:"$undefined"
+1f:"$undefined"
+18:"$undefined"

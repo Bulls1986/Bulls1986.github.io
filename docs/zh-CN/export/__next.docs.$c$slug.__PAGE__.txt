@@ -1,0 +1,80 @@
+2:"$Sreact.fragment"
+3:"/_next/static/chunks/0k70hjlo--8kd.js"
+4:"/_next/static/chunks/0sy1g1eblkwcr.js"
+5:I[6015,["$3","$4"],"default"]
+6:I[6606,["$3"],"default"]
+7:I[42776,["$3"],"default"]
+b:"/_next/static/chunks/2pqb8ebiqd0wt.js"
+c:I[83809,["$3","$4","$b"],""]
+10:I[60262,["$3","$4","$b"],"default"]
+11:I[7282,["$3","$4","$b"],"default"]
+19:"ViewportBoundary"
+1a:I[27821,["$3"],"$19"]
+1b:"MetadataBoundary"
+1c:I[27821,["$3"],"$1b"]
+1d:"$Sreact.suspense"
+1e:I[55428,["$3"],"IconMark"]
+:HL["/_next/static/chunks/3244xxouzu09n.css","style"]
+9:X
+e:X
+e:C
+12:T2087,
+
+<h2 id="pdf-与打印选项">PDF 与打印选项<a class="anchor" aria-hidden="true" tabindex="-1" href="#pdf-与打印选项">#</a></h2>
+<ul>
+<li><strong>Page</strong>：纸张大小、方向与边距。</li>
+<li><strong>Style</strong>：字体、字号、行距、标题自动编号等。</li>
+<li><strong>Theme</strong>：导出时的页面主题，与应用界面的 Light/Dark/Paper 外观不同。</li>
+<li><strong>Header and Footer</strong>：可选择页眉、页脚布局并输入文字，并可开启自动页码；导出与打印的页脚绘制在页面下边距盒内，与长文正文分离，不再覆盖正文末行。</li>
+</ul>
+<h2 id="pdf-分页预览与保存">PDF 分页预览与保存<a class="anchor" aria-hidden="true" tabindex="-1" href="#pdf-分页预览与保存">#</a></h2>
+<p>选择导出为 PDF 时，Inkiva 将预览生成与写入磁盘分成明确的两步：</p>
+<ul>
+<li><strong>生成并核对分页预览</strong>：在导出弹窗中显式点击 <strong>Generate preview（生成预览）</strong>，生成真实分页预览后逐页翻阅并核对实际总页数与排版效果。</li>
+<li><strong>同产物保存</strong>：点击 <strong>Save PDF（保存 PDF）</strong> 时直接写出刚刚预览确认的同一份 PDF 产物，不会在保存阶段重新渲染。</li>
+<li><strong>改设置后需刷新预览</strong>：修改纸张大小、方向、边距、主题、样式、页眉/页脚或自动页码开关后，旧预览会标记为已过期并禁止直接保存，需点击 <strong>Refresh preview（刷新预览）</strong> 重新生成后再保存。</li>
+<li><strong>取消与异常安全</strong>：取消导出或保存失败不会覆盖已有目标文件，也不会修改源 Markdown 文件。</li>
+</ul>
+<h2 id="自动页码">自动页码<a class="anchor" aria-hidden="true" tabindex="-1" href="#自动页码">#</a></h2>
+<p>「页眉和页脚」中的「显示页码」默认关闭，关闭时不占用任何一行。开启后，页脚下方另起一行居中显示「第 N / M 页」，从第一页连续编号到实际总页数；已有页脚文字仍在上方自己的一行内显示。页码只出现在 PDF 中，不影响打印与 HTML 导出。</p>
+<p>页码画在页面下边距内。每次生成预览后，Inkiva 会检查实际排版：正文、已有页脚和页码必须各自独立成行。若下边距过小或页脚过高导致三者相碰，预览会标记版面不足并禁止保存，请增大下边距或缩短页脚文字后重新生成；此时不会写出任何文件。</p>
+<p>页码设置按两条路径处理：从「文件 → 导出 → PDF」新一次导出时总是默认关闭；保存成功后使用「再次导出」会沿用刚才保存的页码设置，但仍需重新生成预览才能再次保存。</p>
+<h2 id="显式分页符">显式分页符<a class="anchor" aria-hidden="true" tabindex="-1" href="#显式分页符">#</a></h2>
+<p>通过 <strong>Paragraph → Insert Page Break</strong> 或在空段落中输入 <span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>/pagebreak</span></span></code></span>，可插入显式分页块。底层保存为标准 HTML 注释 <span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>&#x3C;!-- pagebreak --></span></span></code></span>，不会引入专有格式，导出 PDF 或打印时将在该位置强制分页。</p>
+<h2 id="文档导入与-pandoc-引导">文档导入与 Pandoc 引导<a class="anchor" aria-hidden="true" tabindex="-1" href="#文档导入与-pandoc-引导">#</a></h2>
+<p>通过 <strong>File → Import</strong> 可将外部文档导入为 Markdown：HTML、纯文本与 TextBundle 由内置转换器原生处理；如需导入 <span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>.docx</span></span></code></span>、<span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>.epub</span></span></code></span>、<span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>.tex</span></span></code></span>、<span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>.rst</span></span></code></span> 等格式则依托本机 Pandoc，未检测到 Pandoc 时导入面板会展示安装与配置引导，且不改写源文件。</p>
+<h2 id="自包含单文件-html-导出">自包含单文件 HTML 导出<a class="anchor" aria-hidden="true" tabindex="-1" href="#自包含单文件-html-导出">#</a></h2>
+<p>导出为 HTML 时，默认勾选「自包含单文件 HTML」，生成的页面可直接离线打开与分享：</p>
+<ul>
+<li><strong>本地资源内嵌</strong>：主进程流式将本地图片（含 SVG）编码为 Base64 内嵌至 HTML，同时保留离线可用的 KaTeX 字体与 Mermaid 矢量图。</li>
+<li><strong>体积预估与非阻塞提醒</strong>：导出前展示实时内嵌资源数与预估体积；单图超过 <span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>10 MB</span></span></code></span> 或总计超过 <span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>25 MB</span></span></code></span> 时给出非阻塞体积提示。</li>
+<li><strong>异常资源清单</strong>：缺失本地图片、远程外部 URL 与 PlantUML 图表会收拢在可折叠异常清单中，便于导出前集中核对。</li>
+<li><strong>独立图片图注</strong>：带图注的独立图片在导出 HTML 与 PDF 时会输出为语义化的 <span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>&#x3C;figure></span></span></code></span> 与 <span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>&#x3C;figcaption></span></span></code></span> 结构。</li>
+</ul>
+<h2 id="缺图占位与提示">缺图占位与提示<a class="anchor" aria-hidden="true" tabindex="-1" href="#缺图占位与提示">#</a></h2>
+<p>当文档存在缺失的本地图片时，不会阻断 PDF 导出，也不会改写源 Markdown：</p>
+<ul>
+<li><strong>可见占位框</strong>：预览与导出的 PDF 会在隔离打印壳中绘制可见占位框；已知原图尺寸时尽量保留原占位尺寸，未知尺寸时采用紧凑占位框，并提示补回图片后分页位置可能变化。</li>
+<li><strong>脱敏汇总横幅</strong>：导出面板顶部横幅仅展示缺图数量与脱敏标识，不暴露本机绝对文件路径。</li>
+</ul>
+<p>实机窗口采用左侧分页预览、右侧 5 个设置标签页（默认打开 <strong>Page</strong>，其余包含 <strong>Style</strong>、<strong>Theme</strong>、<strong>Header &#x26; Footer</strong> 与 <strong>Table of Contents</strong>）的分栏布局，支持代码/短表格防跨页断开、页眉页脚变量芯片、缺图定位提示以及一键 <strong>Quick Export PDF</strong>（下方为 v0.8.0 实机界面截图）。</p>
+<p><img src="/docs/assets/inkiva-export.png" alt="Windows v0.8.0 PDF 导出选项实机截图，展示左侧实时预览与右侧 Page、Style、Theme、Header &#x26; Footer、Table of Contents 五页签及防断页和快速导出控件"></p>
+<p>查看<a href="/docs/zh-CN/export-themes/" class="link">导出主题</a>和<a href="https://www.inkiva.net/docs/export/" class="link">英文导出说明</a>，或在 <a href="/zh-CN/compare/typora/" class="link">Typora、MarkText 与 Inkiva 对比</a> 与 <a href="/zh-CN/compare/marktext/" class="link">Inkiva vs MarkText 对比</a> 中了解 PDF 分页预览与单文件 HTML 导出的跨编辑器差异。</p>f:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"docs-shell","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"TechArticle\",\"@id\":\"https://www.inkiva.net/docs/zh-CN/export/#article\",\"headline\":\"导出文档#\",\"description\":\"Inkiva 可以将当前 Markdown 文档导出为 PDF 或 HTML，也可以使用系统打印功能。通过 File → Export 选择格式；这不会将原始 Markdown 文件变成其他专有格式。\",\"url\":\"https://www.inkiva.net/docs/zh-CN/export/\",\"inLanguage\":\"zh-CN\",\"isPartOf\":{\"@id\":\"https://www.inkiva.net/#website\"},\"author\":{\"@id\":\"https://www.inkiva.net/#organization\"},\"publisher\":{\"@id\":\"https://www.inkiva.net/#organization\"},\"mainEntityOfPage\":{\"@id\":\"https://www.inkiva.net/docs/zh-CN/export/#page\"}},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://www.inkiva.net/docs/zh-CN/export/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Inkiva · 墨映\",\"item\":\"https://www.inkiva.net/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Documentation\",\"item\":\"https://www.inkiva.net/docs/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"导出文档#\",\"item\":\"https://www.inkiva.net/docs/zh-CN/export/\"}]}]}"}}],["$","$L10",null,{"activeTab":"zh","activeHref":"/docs/zh-CN/export/"}],["$","main",null,{"className":"doc-main","children":[["$","$L11",null,{}],["$","article",null,{"className":"doc-article","lang":"zh-CN","children":[["$","nav",null,{"className":"breadcrumb","aria-label":"Breadcrumb","children":[["$","$Lc",null,{"href":"/docs/zh-CN/introduction/","children":"中文使用手册"}],["$","span",null,{"className":"sep","children":"/"}],["$","span",null,{"className":"cur","children":"导出、外观与图片"}],["$","span",null,{"className":"sep","children":"/"}],["$","span",null,{"className":"cur","children":"导出与打印"}]]}],["$","div",null,{"className":"doc-eyebrow","children":"中文使用手册"}],["$","h1",null,{"className":"art-title","children":"导出文档#"}],["$","p",null,{"className":"art-lead","children":"Inkiva 可以将当前 Markdown 文档导出为 PDF 或 HTML，也可以使用系统打印功能。通过 File → Export 选择格式；这不会将原始 Markdown 文件变成其他专有格式。"}],["$","div",null,{"className":"prose","dangerouslySetInnerHTML":{"__html":"$12"}}],"$L13","$L14"]}]]}],"$L15"]}],["$L16"],"$L17"]}],"p":"$@18","v":null,"s":"$9"}}]]
+a:[["children",{"s":{"n":"slug","t":"c","k":"zh-CN/export","s":[]},"h":131168,"d":{"r":["$","$2","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}],"notFound":[["$","main",null,{"className":"doc-main doc-notfound","children":["$","article",null,{"className":"doc-article","children":[["$","div",null,{"className":"doc-eyebrow","children":"404"}],["$","h1",null,{"className":"art-title","children":"Page not found"}],["$","p",null,{"className":"art-lead","children":["The page you're looking for has moved or never existed. Try the documentation home, or press ",["$","code",null,{"className":"inline","children":"⌘K"}]," to search."]}],["$","p",null,{"children":["$","$Lc",null,{"className":"doc-cta","href":"/docs/introduction/","children":["Back to ","Introduction"]}]}]]}]}],[]]}]]}],"p":"$@d","v":"$e","s":"$9"},"c":"$Qf"}]]
+1:[["children",{"s":"docs","h":262208,"d":{"r":["$","$2","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3244xxouzu09n.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/0sy1g1eblkwcr.js","async":true}]],[["$","div",null,{"className":"bg-fx"}],["$","div",null,{"className":"bg-grid"}],["$","$L5",null,{"children":["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]}]]]}],"p":"$@8","v":null,"s":"$9"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":262160,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1a",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#0b63e5"}]]}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1d",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"导出与打印 · Inkiva Docs"}],["$","meta","1",{"name":"description","content":"PDF、HTML 与打印"}],["$","meta","2",{"name":"application-name","content":"Inkiva · 墨映"}],["$","link","3",{"rel":"author","href":"https://github.com/Bulls1986"}],["$","meta","4",{"name":"author","content":"Bulls1986"}],["$","meta","5",{"name":"keywords","content":"markdown editor,document-first Markdown,CommonMark,GitHub Flavored Markdown,GFM,KaTeX,Mermaid,PlantUML,Electron,macOS,Windows,Apple silicon"}],["$","meta","6",{"name":"creator","content":"Bulls1986"}],["$","link","7",{"rel":"canonical","href":"https://www.inkiva.net/docs/zh-CN/export/"}],["$","link","8",{"rel":"alternate","hrefLang":"en-US","href":"https://www.inkiva.net/docs/export/"}],["$","link","9",{"rel":"alternate","hrefLang":"zh-CN","href":"https://www.inkiva.net/docs/zh-CN/export/"}],["$","meta","10",{"property":"og:title","content":"导出与打印 · Inkiva Docs"}],["$","meta","11",{"property":"og:description","content":"PDF、HTML 与打印"}],["$","meta","12",{"property":"og:url","content":"https://www.inkiva.net/docs/zh-CN/export/"}],["$","meta","13",{"property":"og:site_name","content":"Inkiva · 墨映"}],["$","meta","14",{"property":"og:locale","content":"zh_CN"}],["$","meta","15",{"property":"og:image","content":"https://www.inkiva.net/assets/inkiva-og.png"}],["$","meta","16",{"property":"og:image:width","content":"1200"}],["$","meta","17",{"property":"og:image:height","content":"630"}],["$","meta","18",{"property":"og:image:alt","content":"Inkiva Markdown Editor — document-first WYSIWYG Markdown editing"}],["$","meta","19",{"property":"og:type","content":"article"}],["$","meta","20",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","21",{"name":"twitter:title","content":"导出与打印 · Inkiva Docs"}],["$","meta","22",{"name":"twitter:description","content":"PDF、HTML 与打印"}],["$","meta","23",{"name":"twitter:image","content":"https://www.inkiva.net/assets/inkiva-og.png"}],["$","meta","24",{"name":"twitter:image:alt","content":"Inkiva Markdown Editor — document-first WYSIWYG Markdown editing"}],["$","meta","25",{"name":"twitter:image:width","content":"1200"}],["$","meta","26",{"name":"twitter:image:height","content":"630"}],["$","link","27",{"rel":"icon","href":"/favicon.png"}],["$","$L1e","28",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1f","v":null,"s":"$9"}},"u":"$@20","b":"oheCMxgF6xKU-f-CTVHZj"}
+21:I[22570,["$3","$4","$b"],"default"]
+22:I[27821,["$3"],"OutletBoundary"]
+13:["$","nav",null,{"className":"pager","aria-label":"Previous / next page","children":[["$","$Lc",null,{"className":"prev","href":"/docs/zh-CN/cli/","children":[["$","span",null,{"className":"dir","children":[["$","svg",null,{"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"2","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":true,"children":["$","path",null,{"d":"M19 12H5M12 5l-7 7 7 7"}]}],"Previous"]}],["$","span",null,{"className":"nm","children":"命令行"}]]}],["$","$Lc",null,{"className":"next","href":"/docs/zh-CN/themes/","children":[["$","span",null,{"className":"dir","children":["Next",["$","svg",null,{"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"2","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":true,"children":["$","path",null,{"d":"M5 12h14M12 5l7 7-7 7"}]}]]}],["$","span",null,{"className":"nm","children":"外观主题"}]]}]]}]
+14:["$","footer",null,{"className":"doc-footer","children":[["$","span",null,{"children":"以 develop 分支为准 · GPL-3.0 开源许可证"}],["$","a",null,{"className":"edit-link","href":"https://github.com/Bulls1986/Inkiva/edit/develop/packages/website/content/docs/zh-CN/export.md","target":"_blank","rel":"noopener noreferrer","children":[["$","svg",null,{"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"2","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":true,"children":[["$","path",null,{"d":"M12 20h9"}],["$","path",null,{"d":"M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4z"}]]}],"在 GitHub 编辑此页面"]}]]}]
+15:["$","$L21",null,{"entries":[{"id":"pdf-与打印选项","text":"PDF 与打印选项","depth":2},{"id":"pdf-分页预览与保存","text":"PDF 分页预览与保存","depth":2},{"id":"自动页码","text":"自动页码","depth":2},{"id":"显式分页符","text":"显式分页符","depth":2},{"id":"文档导入与-pandoc-引导","text":"文档导入与 Pandoc 引导","depth":2},{"id":"自包含单文件-html-导出","text":"自包含单文件 HTML 导出","depth":2},{"id":"缺图占位与提示","text":"缺图占位与提示","depth":2}]}]
+16:["$","script","script-0",{"src":"/_next/static/chunks/2pqb8ebiqd0wt.js","async":true}]
+17:["$","$L22",null,{"children":["$","$1d",null,{"name":"Next.MetadataOutlet","children":"$@23"}]}]
+20:true
+9:300
+23:null
+9:C
+d:"$undefined"
+8:"$undefined"
+1f:"$undefined"
+18:"$undefined"

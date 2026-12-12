@@ -1,0 +1,116 @@
+2:"$Sreact.fragment"
+3:"/_next/static/chunks/0k70hjlo--8kd.js"
+4:"/_next/static/chunks/0sy1g1eblkwcr.js"
+5:I[6015,["$3","$4"],"default"]
+6:I[6606,["$3"],"default"]
+7:I[42776,["$3"],"default"]
+b:"/_next/static/chunks/2pqb8ebiqd0wt.js"
+c:I[83809,["$3","$4","$b"],""]
+11:I[60262,["$3","$4","$b"],"default"]
+12:I[7282,["$3","$4","$b"],"default"]
+1a:"ViewportBoundary"
+1b:I[27821,["$3"],"$1a"]
+1c:"MetadataBoundary"
+1d:I[27821,["$3"],"$1c"]
+1e:"$Sreact.suspense"
+1f:I[55428,["$3"],"IconMark"]
+:HL["/_next/static/chunks/3244xxouzu09n.css","style"]
+9:X
+e:X
+e:C
+10:T43f,{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://www.inkiva.net/docs/dev/ipc/#article","headline":"Inter-Process Communication (IPC)#","description":"The desktop renderer is sandboxed. All privileged renderer-to-main operations must cross the typed preload bridge; renderer code must not import Electron main-process APIs directly.","url":"https://www.inkiva.net/docs/dev/ipc/","inLanguage":"en-US","isPartOf":{"@id":"https://www.inkiva.net/#website"},"author":{"@id":"https://www.inkiva.net/#organization"},"publisher":{"@id":"https://www.inkiva.net/#organization"},"mainEntityOfPage":{"@id":"https://www.inkiva.net/docs/dev/ipc/#page"}},{"@type":"BreadcrumbList","@id":"https://www.inkiva.net/docs/dev/ipc/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Inkiva · 墨映","item":"https://www.inkiva.net/"},{"@type":"ListItem","position":2,"name":"Documentation","item":"https://www.inkiva.net/docs/"},{"@type":"ListItem","position":3,"name":"Inter-Process Communication (IPC)#","item":"https://www.inkiva.net/docs/dev/ipc/"}]}]}13:T1dc1,
+
+<h2 id="security-boundary">Security boundary<a class="anchor" aria-hidden="true" tabindex="-1" href="#security-boundary">#</a></h2>
+<p>The BrowserWindow configuration in <strong>packages/desktop/src/main/config.ts</strong> enables context isolation and sandboxing and disables Node integration. The preload entrypoint is <strong>packages/desktop/src/preload/index.ts</strong> and exposes narrow APIs through contextBridge.</p>
+<p>Do not weaken these settings to make a feature or test easier. Add the required capability to the preload boundary instead.</p>
+<h2 id="contract-owners">Contract owners<a class="anchor" aria-hidden="true" tabindex="-1" href="#contract-owners">#</a></h2>
+<ul>
+<li><strong>packages/desktop/src/shared/types/ipc.ts</strong> — channel maps and cross-process argument/return contracts.</li>
+<li><strong>packages/desktop/src/main/ipc/</strong> — main-process handlers and registration.</li>
+<li><strong>packages/desktop/src/preload/index.ts</strong> — renderer-facing bridge and domain facades.</li>
+<li><strong>packages/desktop/src/renderer/</strong> — consumers of the exposed APIs.</li>
+</ul>
+<h2 id="channel-categories">Channel categories<a class="anchor" aria-hidden="true" tabindex="-1" href="#channel-categories">#</a></h2>
+<div class="tbl-wrap"><table class="md">
+<thead>
+<tr>
+<th>Type</th>
+<th>Direction</th>
+<th>Semantics</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>IpcInvokeChannels</td>
+<td>renderer → main</td>
+<td>Promise-based request/response through ipcMain.handle</td>
+</tr>
+<tr>
+<td>IpcSendChannels</td>
+<td>renderer → main</td>
+<td>fire-and-forget message through ipcMain.on</td>
+</tr>
+<tr>
+<td>IpcSyncChannels</td>
+<td>renderer → main</td>
+<td>synchronous request; avoid adding new uses</td>
+</tr>
+<tr>
+<td>IpcMainEventChannels</td>
+<td>main → renderer</td>
+<td>main-process event pushed to a renderer</td>
+</tr>
+</tbody>
+</table></div>
+<p>Most channels use the <strong>mt::</strong> prefix. A small number of legacy internal channels retain older names; do not rename them without checking all senders, handlers and listeners.</p>
+<h2 id="renderer-side-usage">Renderer-side usage<a class="anchor" aria-hidden="true" tabindex="-1" href="#renderer-side-usage">#</a></h2>
+<p>Use the typed wrapper exposed by the preload bridge:</p>
+<figure data-rehype-pretty-code-figure=""><div class="code"><div class="code-bar"><span class="lang">ts</span><button class="copy-btn" type="button" data-copy="const stat = await window.electron.ipcRenderer.invoke(&#x27;mt::fs::stat&#x27;, fullPath)
+ 
+window.electron.ipcRenderer.send(&#x27;mt::format-link-click&#x27;, {
+  data,
+  dirname
+})
+ 
+const off = window.electron.ipcRenderer.on(&#x27;mt::screenshot-captured&#x27;, () => {
+  // Handle the event.
+})" aria-label="Copy code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg><span class="label">Copy</span></button></div><pre tabindex="0" data-language="ts" data-theme="github-dark-dimmed github-light"><code data-language="ts" data-theme="github-dark-dimmed github-light" style="display: grid;"><span data-line=""><span style="--shiki-dark:#F47067;--shiki-light:#D73A49">const</span><span style="--shiki-dark:#6CB6FF;--shiki-light:#005CC5"> stat</span><span style="--shiki-dark:#F47067;--shiki-light:#D73A49"> =</span><span style="--shiki-dark:#F47067;--shiki-light:#D73A49"> await</span><span style="--shiki-dark:#ADBAC7;--shiki-light:#24292E"> window.electron.ipcRenderer.</span><span style="--shiki-dark:#DCBDFB;--shiki-light:#6F42C1">invoke</span><span style="--shiki-dark:#ADBAC7;--shiki-light:#24292E">(</span><span style="--shiki-dark:#96D0FF;--shiki-light:#032F62">'mt::fs::stat'</span><span style="--shiki-dark:#ADBAC7;--shiki-light:#24292E">, fullPath)</span></span>
+<span data-line=""> </span>
+<span data-line=""><span style="--shiki-dark:#ADBAC7;--shiki-light:#24292E">window.electron.ipcRenderer.</span><span style="--shiki-dark:#DCBDFB;--shiki-light:#6F42C1">send</span><span style="--shiki-dark:#ADBAC7;--shiki-light:#24292E">(</span><span style="--shiki-dark:#96D0FF;--shiki-light:#032F62">'mt::format-link-click'</span><span style="--shiki-dark:#ADBAC7;--shiki-light:#24292E">, {</span></span>
+<span data-line=""><span style="--shiki-dark:#ADBAC7;--shiki-light:#24292E">  data,</span></span>
+<span data-line=""><span style="--shiki-dark:#ADBAC7;--shiki-light:#24292E">  dirname</span></span>
+<span data-line=""><span style="--shiki-dark:#ADBAC7;--shiki-light:#24292E">})</span></span>
+<span data-line=""> </span>
+<span data-line=""><span style="--shiki-dark:#F47067;--shiki-light:#D73A49">const</span><span style="--shiki-dark:#6CB6FF;--shiki-light:#005CC5"> off</span><span style="--shiki-dark:#F47067;--shiki-light:#D73A49"> =</span><span style="--shiki-dark:#ADBAC7;--shiki-light:#24292E"> window.electron.ipcRenderer.</span><span style="--shiki-dark:#DCBDFB;--shiki-light:#6F42C1">on</span><span style="--shiki-dark:#ADBAC7;--shiki-light:#24292E">(</span><span style="--shiki-dark:#96D0FF;--shiki-light:#032F62">'mt::screenshot-captured'</span><span style="--shiki-dark:#ADBAC7;--shiki-light:#24292E">, () </span><span style="--shiki-dark:#F47067;--shiki-light:#D73A49">=></span><span style="--shiki-dark:#ADBAC7;--shiki-light:#24292E"> {</span></span>
+<span data-line=""><span style="--shiki-dark:#768390;--shiki-light:#6A737D">  // Handle the event.</span></span>
+<span data-line=""><span style="--shiki-dark:#ADBAC7;--shiki-light:#24292E">})</span></span></code></pre></div></figure>
+<p>The wrapper checks registered channel names and declared call signatures. Do not assume every legacy payload has a deeply strict type: some channel argument and return values intentionally remain <strong>unknown</strong> or broad while the migration is incomplete. ARCH-02 records the migrated slice and the remaining boundary debt.</p>
+<h2 id="domain-apis">Domain APIs<a class="anchor" aria-hidden="true" tabindex="-1" href="#domain-apis">#</a></h2>
+<p>Prefer a narrow domain API when preload already exposes one rather than adding raw IPC calls to UI components. Current preload facades include document intelligence, file utilities, path helpers, ripgrep/search, image upload and font access. For example, workspace/document-intelligence operations are exposed through <strong>window.documentIntelligence</strong>.</p>
+<p>Keep filesystem and Electron implementation details in the main process. The renderer should request a user-level operation, not construct privileged paths or call Node APIs directly.</p>
+<h2 id="adding-a-channel">Adding a channel<a class="anchor" aria-hidden="true" tabindex="-1" href="#adding-a-channel">#</a></h2>
+<ol>
+<li>Define the channel name, argument tuple and return/event payload in <strong>packages/desktop/src/shared/types/ipc.ts</strong>.</li>
+<li>Implement the main-side handler under <strong>packages/desktop/src/main/ipc/</strong> and register it through the existing IPC registration path.</li>
+<li>Expose a narrow method through preload when a domain facade is appropriate; avoid spreading raw IPC calls across components.</li>
+<li>Add focused tests for the contract and its failure/cleanup behavior.</li>
+<li>Run the relevant typecheck and test gate. See <a href="https://github.com/Bulls1986/Inkiva/blob/develop/docs/agent/TESTING.md" class="link">Testing</a> and <a href="https://github.com/Bulls1986/Inkiva/blob/develop/docs/architecture/ARCH-02-IPC-CONTRACT.md" class="link">ARCH-02</a>.</li>
+</ol>f:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"docs-shell","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$10"}}],["$","$L11",null,{"activeTab":"dev","activeHref":"/docs/dev/ipc/"}],["$","main",null,{"className":"doc-main","children":[["$","$L12",null,{}],["$","article",null,{"className":"doc-article","lang":"en","children":[["$","nav",null,{"className":"breadcrumb","aria-label":"Breadcrumb","children":[["$","$Lc",null,{"href":"/docs/dev/overview/","children":"Developer docs"}],["$","span",null,{"className":"sep","children":"/"}],["$","span",null,{"className":"cur","children":"Architecture & code"}],["$","span",null,{"className":"sep","children":"/"}],["$","span",null,{"className":"cur","children":"IPC"}]]}],["$","div",null,{"className":"doc-eyebrow","children":"Developer documentation"}],["$","h1",null,{"className":"art-title","children":"Inter-Process Communication (IPC)#"}],["$","p",null,{"className":"art-lead","children":"The desktop renderer is sandboxed. All privileged renderer-to-main operations must cross the typed preload bridge; renderer code must not import Electron main-process APIs directly."}],["$","div",null,{"className":"prose","dangerouslySetInnerHTML":{"__html":"$13"}}],"$L14","$L15"]}]]}],"$L16"]}],["$L17"],"$L18"]}],"p":"$@19","v":null,"s":"$9"}}]]
+a:[["children",{"s":{"n":"slug","t":"c","k":"dev/ipc","s":[]},"h":131168,"d":{"r":["$","$2","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}],"notFound":[["$","main",null,{"className":"doc-main doc-notfound","children":["$","article",null,{"className":"doc-article","children":[["$","div",null,{"className":"doc-eyebrow","children":"404"}],["$","h1",null,{"className":"art-title","children":"Page not found"}],["$","p",null,{"className":"art-lead","children":["The page you're looking for has moved or never existed. Try the documentation home, or press ",["$","code",null,{"className":"inline","children":"⌘K"}]," to search."]}],["$","p",null,{"children":["$","$Lc",null,{"className":"doc-cta","href":"/docs/introduction/","children":["Back to ","Introduction"]}]}]]}]}],[]]}]]}],"p":"$@d","v":"$e","s":"$9"},"c":"$Qf"}]]
+1:[["children",{"s":"docs","h":262208,"d":{"r":["$","$2","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3244xxouzu09n.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/0sy1g1eblkwcr.js","async":true}]],[["$","div",null,{"className":"bg-fx"}],["$","div",null,{"className":"bg-grid"}],["$","$L5",null,{"children":["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]}]]]}],"p":"$@8","v":null,"s":"$9"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":262160,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1b",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#0b63e5"}]]}],["$","$L1d",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1e",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"IPC · Inkiva Docs"}],["$","meta","1",{"name":"description","content":"Typed mt:: channel catalog"}],["$","meta","2",{"name":"application-name","content":"Inkiva · 墨映"}],["$","link","3",{"rel":"author","href":"https://github.com/Bulls1986"}],["$","meta","4",{"name":"author","content":"Bulls1986"}],["$","meta","5",{"name":"keywords","content":"markdown editor,document-first Markdown,CommonMark,GitHub Flavored Markdown,GFM,KaTeX,Mermaid,PlantUML,Electron,macOS,Windows,Apple silicon"}],["$","meta","6",{"name":"creator","content":"Bulls1986"}],["$","link","7",{"rel":"canonical","href":"https://www.inkiva.net/docs/dev/ipc/"}],["$","meta","8",{"property":"og:title","content":"IPC · Inkiva Docs"}],["$","meta","9",{"property":"og:description","content":"Typed mt:: channel catalog"}],["$","meta","10",{"property":"og:url","content":"https://www.inkiva.net/docs/dev/ipc/"}],["$","meta","11",{"property":"og:site_name","content":"Inkiva · 墨映"}],["$","meta","12",{"property":"og:locale","content":"en_US"}],["$","meta","13",{"property":"og:image","content":"https://www.inkiva.net/assets/inkiva-og.png"}],["$","meta","14",{"property":"og:image:width","content":"1200"}],["$","meta","15",{"property":"og:image:height","content":"630"}],["$","meta","16",{"property":"og:image:alt","content":"Inkiva Markdown Editor — document-first WYSIWYG Markdown editing"}],["$","meta","17",{"property":"og:type","content":"article"}],["$","meta","18",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","19",{"name":"twitter:title","content":"IPC · Inkiva Docs"}],["$","meta","20",{"name":"twitter:description","content":"Typed mt:: channel catalog"}],["$","meta","21",{"name":"twitter:image","content":"https://www.inkiva.net/assets/inkiva-og.png"}],["$","meta","22",{"name":"twitter:image:alt","content":"Inkiva Markdown Editor — document-first WYSIWYG Markdown editing"}],["$","meta","23",{"name":"twitter:image:width","content":"1200"}],["$","meta","24",{"name":"twitter:image:height","content":"630"}],["$","link","25",{"rel":"icon","href":"/favicon.png"}],["$","$L1f","26",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@20","v":null,"s":"$9"}},"u":"$@21","b":"oheCMxgF6xKU-f-CTVHZj"}
+22:I[22570,["$3","$4","$b"],"default"]
+23:I[27821,["$3"],"OutletBoundary"]
+14:["$","nav",null,{"className":"pager","aria-label":"Previous / next page","children":[["$","$Lc",null,{"className":"prev","href":"/docs/dev/interface/","children":[["$","span",null,{"className":"dir","children":[["$","svg",null,{"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"2","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":true,"children":["$","path",null,{"d":"M19 12H5M12 5l-7 7 7 7"}]}],"Previous"]}],["$","span",null,{"className":"nm","children":"Interface"}]]}],["$","$Lc",null,{"className":"next","href":"/docs/dev/typescript/","children":[["$","span",null,{"className":"dir","children":["Next",["$","svg",null,{"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"2","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":true,"children":["$","path",null,{"d":"M5 12h14M12 5l7 7-7 7"}]}]]}],["$","span",null,{"className":"nm","children":"TypeScript"}]]}]]}]
+15:["$","footer",null,{"className":"doc-footer","children":[["$","span",null,{"children":"Last reviewed in the develop branch · open source under the GPL-3.0 license."}],["$","a",null,{"className":"edit-link","href":"https://github.com/Bulls1986/Inkiva/edit/develop/packages/website/content/docs/dev/IPC.md","target":"_blank","rel":"noopener noreferrer","children":[["$","svg",null,{"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"2","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":true,"children":[["$","path",null,{"d":"M12 20h9"}],["$","path",null,{"d":"M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4z"}]]}],"Edit this page on GitHub"]}]]}]
+16:["$","$L22",null,{"entries":[{"id":"security-boundary","text":"Security boundary","depth":2},{"id":"contract-owners","text":"Contract owners","depth":2},{"id":"channel-categories","text":"Channel categories","depth":2},{"id":"renderer-side-usage","text":"Renderer-side usage","depth":2},{"id":"domain-apis","text":"Domain APIs","depth":2},{"id":"adding-a-channel","text":"Adding a channel","depth":2}]}]
+17:["$","script","script-0",{"src":"/_next/static/chunks/2pqb8ebiqd0wt.js","async":true}]
+18:["$","$L23",null,{"children":["$","$1e",null,{"name":"Next.MetadataOutlet","children":"$@24"}]}]
+21:true
+9:300
+24:null
+9:C
+d:"$undefined"
+8:"$undefined"
+20:"$undefined"
+19:"$undefined"
