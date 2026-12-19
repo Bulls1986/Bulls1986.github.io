@@ -1,0 +1,178 @@
+2:"$Sreact.fragment"
+3:"/_next/static/chunks/0k70hjlo--8kd.js"
+4:"/_next/static/chunks/0sy1g1eblkwcr.js"
+5:I[6015,["$3","$4"],"default"]
+6:I[6606,["$3"],"default"]
+7:I[42776,["$3"],"default"]
+b:"/_next/static/chunks/2pqb8ebiqd0wt.js"
+c:I[83809,["$3","$4","$b"],""]
+10:I[60262,["$3","$4","$b"],"default"]
+11:I[7282,["$3","$4","$b"],"default"]
+19:"ViewportBoundary"
+1a:I[27821,["$3"],"$19"]
+1b:"MetadataBoundary"
+1c:I[27821,["$3"],"$1b"]
+1d:"$Sreact.suspense"
+1e:I[55428,["$3"],"IconMark"]
+:HL["/_next/static/chunks/3244xxouzu09n.css","style"]
+9:X
+e:X
+e:C
+12:T6da4,
+
+<p><strong>文件 → 导出</strong> 菜单已精简为 3 项（<strong>导出…</strong>、<strong>快速导出 PDF</strong>、<strong>再次导出</strong>）；<strong>文件 → 导入</strong> 对称收敛为 3 项子菜单（<strong>导入文档…</strong>、<strong>打包文档（TextBundle / TextPack）…</strong>、<strong>网页剪藏为 Markdown…</strong>）。</p>
+<h2 id="统一导出中心63-二维模型">统一导出中心（6×3 二维模型）<a class="anchor" aria-hidden="true" tabindex="-1" href="#统一导出中心63-二维模型">#</a></h2>
+<p>导出中心采用 <strong>6 种目标格式 × 3 态导出范围</strong> 的二维正交模型：</p>
+<div class="tbl-wrap"><table class="md">
+<thead>
+<tr>
+<th>目标格式</th>
+<th>支持的导出范围</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>PDF 文档</strong>（<span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>.pdf</span></span></code></span>）</td>
+<td>当前文档 / 批量导出 / 合并成书</td>
+<td>在 <strong>当前文档</strong> 范围内可内联切换 <strong>标准排版（实时预览）</strong> 与 <strong>Typst 出版级</strong>（<span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>INKIVA_TYPST</span></span></code></span>）引擎。</td>
+</tr>
+<tr>
+<td><strong>网页 HTML</strong>（<span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>.html</span></span></code></span>）</td>
+<td>当前文档 / 批量导出</td>
+<td>默认生成自包含离线单文件 HTML，提供实时体积预估。</td>
+</tr>
+<tr>
+<td><strong>长图 PNG</strong>（<span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>.png</span></span></code></span>）</td>
+<td>当前文档</td>
+<td>生成便于分享的长图并显示尺寸预估。</td>
+</tr>
+<tr>
+<td><strong>电子书 EPUB</strong>（<span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>.epub</span></span></code></span>）</td>
+<td>合并成书（自动预选当前文档）</td>
+<td>未打开文件夹时自动注入并预选当前文档，支持<strong>单篇 EPUB 导出</strong>；依托本机 <span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>pandoc</span></span></code></span>（<span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>INKIVA_PANDOC</span></span></code></span>）转换。</td>
+</tr>
+<tr>
+<td><strong>Word / ODT</strong>（<span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>.docx · .odt</span></span></code></span>）</td>
+<td>当前文档</td>
+<td>依托本机 <span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>pandoc</span></span></code></span>（<span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>INKIVA_PANDOC</span></span></code></span>），未安装时在面板内直接给出安装与检测引导。</td>
+</tr>
+<tr>
+<td><strong>归档打包</strong>（<span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>.zip · TextBundle</span></span></code></span>）</td>
+<td>当前文档</td>
+<td>支持零依赖 Portable ZIP、<span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>.textbundle</span></span></code></span> 与 <span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>.textpack</span></span></code></span> 归档包。</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>防死锁自动回切</strong>：切换到不支持当前范围的格式时自动回切至合法范围并在底部轻提示说明；不可用的范围按钮呈 <span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>aria-disabled</span></span></code></span> 置灰并附带 tooltip 原因提示。</li>
+<li><strong>后台执行与跨 Tab 防竞态</strong>：关闭窗口后导出任务在轻量后台 Toast 中继续运行；从 <strong>PDF 文档 × 当前文档 × 标准排版</strong> 切走时立即取消在途预览请求与防抖定时器，切回且设置未变时直接复显缓存。</li>
+<li><strong>原生打印旁路</strong>：<strong>文件 → 打印</strong> 直接唤起系统原生打印对话框，不经过导出中心弹窗。</li>
+</ul>
+<h2 id="pdf-与打印选项">PDF 与打印选项<a class="anchor" aria-hidden="true" tabindex="-1" href="#pdf-与打印选项">#</a></h2>
+<ul>
+<li><strong>Page</strong>：纸张大小、方向与边距。纸张支持 <strong>A4 / Letter / A5</strong> 快捷预设（自定义宽高每边不小于 100 mm），边距提供<strong>紧凑 12mm / 标准 20mm / 宽幅 28mm</strong>三档预设（自定义每边 0–100 mm）。</li>
+<li><strong>Style</strong>：字体、字号、行距、标题自动编号等。</li>
+<li><strong>Theme</strong>：导出时的页面主题，与应用界面的 Light/Dark/Paper 外观不同。</li>
+<li><strong>Header and Footer</strong>：可选择页眉、页脚布局并输入文字，并可开启自动页码；导出与打印的页脚绘制在页面下边距盒内，与长文正文分离，不再覆盖正文末行。四套<strong>页眉/页脚/页码模板</strong>一键填充：无、极简页码（居中 <span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>page / pages</span></span></code></span> 页脚）、标题+页码（居中标题页眉 + <span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>page / pages</span></span></code></span> 页脚）、学术规范（样式化标题/日期页眉 + 文件名/页码页脚），填充后各字段仍可自由编辑。</li>
+</ul>
+<h2 id="pdf-分页预览与保存">PDF 分页预览与保存<a class="anchor" aria-hidden="true" tabindex="-1" href="#pdf-分页预览与保存">#</a></h2>
+<p>选择导出为 PDF 时，Inkiva 将预览生成与写入磁盘分成明确的两步：</p>
+<ul>
+<li><strong>生成并核对分页预览</strong>：在导出弹窗中显式点击 <strong>Generate preview（生成预览）</strong>，生成真实分页预览后逐页翻阅并核对实际总页数与排版效果。</li>
+<li><strong>同产物保存</strong>：点击 <strong>Save PDF（保存 PDF）</strong> 时直接写出刚刚预览确认的同一份 PDF 产物，不会在保存阶段重新渲染。</li>
+<li><strong>改设置后需刷新预览</strong>：修改纸张大小、方向、边距、主题、样式、页眉/页脚或自动页码开关后，旧预览会标记为已过期并禁止直接保存，需点击 <strong>Refresh preview（刷新预览）</strong> 重新生成后再保存。</li>
+<li><strong>取消与异常安全</strong>：取消导出或保存失败不会覆盖已有目标文件，也不会修改源 Markdown 文件。</li>
+</ul>
+<h2 id="打印保真与防跨页断开">打印保真与防跨页断开<a class="anchor" aria-hidden="true" tabindex="-1" href="#打印保真与防跨页断开">#</a></h2>
+<p>「避免代码块与短表格跨页截断」除代码块与短表格外，同样保护 Mermaid、flowchart、sequence、Vega-Lite、PlantUML 图示、行间公式块与图片；超过一页高度的块会被自动识别并允许自然分页，避免长块把后续页面挤成空页。</p>
+<p>打印输出同时提升保真度：</p>
+<ul>
+<li><strong>表头跨页重复</strong>：表头与表尾行在每个打印页的顶部/底部重复。</li>
+<li><strong>Mermaid 保真</strong>：导出的 Mermaid SVG 保留箭头（marker）与 foreignObject 标签，不再被裁切。</li>
+<li><strong>隐藏编辑器 UI</strong>：折叠/复制按钮、图示工具条、远端图片提示条等仅编辑器可见的控件在 PDF 与打印输出中隐藏。</li>
+</ul>
+<h2 id="自动页码">自动页码<a class="anchor" aria-hidden="true" tabindex="-1" href="#自动页码">#</a></h2>
+<p>「页眉和页脚」中的「显示页码」默认关闭，关闭时不占用任何一行。开启后，页脚下方另起一行居中显示「第 N / M 页」，从第一页连续编号到实际总页数；已有页脚文字仍在上方自己的一行内显示。页码只出现在 PDF 中，不影响打印与 HTML 导出。</p>
+<p>页码画在页面下边距内。每次生成预览后，Inkiva 会检查实际排版：正文、已有页脚和页码必须各自独立成行。若下边距过小或页脚过高导致三者相碰，预览会标记版面不足并禁止保存，请增大下边距或缩短页脚文字后重新生成；此时不会写出任何文件。</p>
+<p>页码设置按两条路径处理：从「文件 → 导出 → PDF」新一次导出时总是默认关闭；保存成功后使用「再次导出」会沿用刚才保存的页码设置，但仍需重新生成预览才能再次保存。</p>
+<h2 id="显式分页符">显式分页符<a class="anchor" aria-hidden="true" tabindex="-1" href="#显式分页符">#</a></h2>
+<p>通过 <strong>Paragraph → Insert Page Break</strong> 或在空段落中输入 <span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>/pagebreak</span></span></code></span>，可插入显式分页块。底层保存为标准 HTML 注释 <span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>&#x3C;!-- pagebreak --></span></span></code></span>，不会引入专有格式，导出 PDF 或打印时将在该位置强制分页。</p>
+<h2 id="文档导入与-pandoc-引导">文档导入与 Pandoc 引导<a class="anchor" aria-hidden="true" tabindex="-1" href="#文档导入与-pandoc-引导">#</a></h2>
+<p>通过 <strong>文件 → 导入 → 导入文档…</strong>（或 <strong>打包文档（TextBundle / TextPack）…</strong> / <strong>网页剪藏为 Markdown…</strong>）可将外部文档导入为 Markdown：HTML、纯文本与 TextBundle 由内置转换器原生处理；如需导入 <span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>.docx</span></span></code></span>、<span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>.epub</span></span></code></span>、<span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>.tex</span></span></code></span>、<span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>.rst</span></span></code></span> 等格式则依托本机 Pandoc，未检测到 Pandoc 时导入面板会展示安装与配置引导，且不改写源文件。</p>
+<h2 id="自包含单文件-html-导出">自包含单文件 HTML 导出<a class="anchor" aria-hidden="true" tabindex="-1" href="#自包含单文件-html-导出">#</a></h2>
+<p>导出为 HTML 时，默认勾选「自包含单文件 HTML」，生成的页面可直接离线打开与分享：</p>
+<ul>
+<li><strong>本地资源内嵌</strong>：主进程流式将本地图片（含 SVG）编码为 Base64 内嵌至 HTML，同时保留离线可用的 KaTeX 字体与 Mermaid 矢量图。</li>
+<li><strong>体积预估与非阻塞提醒</strong>：导出前展示实时内嵌资源数与预估体积；单图超过 <span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>10 MB</span></span></code></span> 或总计超过 <span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>25 MB</span></span></code></span> 时给出非阻塞体积提示。</li>
+<li><strong>异常资源清单</strong>：缺失本地图片、远程外部 URL 与 PlantUML 图表会收拢在可折叠异常清单中，便于导出前集中核对。</li>
+<li><strong>独立图片图注</strong>：带图注的独立图片在导出 HTML 与 PDF 时会输出为语义化的 <span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>&#x3C;figure></span></span></code></span> 与 <span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>&#x3C;figcaption></span></span></code></span> 结构。</li>
+</ul>
+<h2 id="缺图占位与提示">缺图占位与提示<a class="anchor" aria-hidden="true" tabindex="-1" href="#缺图占位与提示">#</a></h2>
+<p>当文档存在缺失的本地图片时，不会阻断 PDF 导出，也不会改写源 Markdown：</p>
+<ul>
+<li><strong>可见占位框</strong>：预览与导出的 PDF 会在隔离打印壳中绘制可见占位框；已知原图尺寸时尽量保留原占位尺寸，未知尺寸时采用紧凑占位框，并提示补回图片后分页位置可能变化。</li>
+<li><strong>脱敏汇总横幅</strong>：导出面板顶部横幅仅展示缺图数量与脱敏标识，不暴露本机绝对文件路径。</li>
+</ul>
+<h2 id="远端图片导出提示">远端图片导出提示<a class="anchor" aria-hidden="true" tabindex="-1" href="#远端图片导出提示">#</a></h2>
+<p>开启「阻止加载远端图片（离线零外联隐私模式）」后（见<a href="/docs/zh-CN/images/" class="link">图片插入与恢复</a>），远端图片不会被加载，导出面板会在写出任何文件前提示：</p>
+<ul>
+<li><strong>按数量提示</strong>：面板报告被隐私模式拦截的远端图片数量；离线或加载失败时则报告未加载成功的数量。</li>
+<li><strong>分场景选择</strong>：隐私拦截时可选「继续导出（保留占位）」或「临时放行并加载后导出」；离线/加载失败时可「重试加载」或「临时放行并加载」，也可继续保留占位导出。</li>
+<li><strong>输出占位</strong>：被拦截的远端图片在隔离打印壳中渲染为带「隐私拦截」原因的可见占位框，源 Markdown 不会被改写。</li>
+</ul>
+<p>实机窗口采用左侧分页预览、右侧 5 个设置标签页（默认打开 <strong>Page</strong>，其余包含 <strong>Style</strong>、<strong>Theme</strong>、<strong>Header &#x26; Footer</strong> 与 <strong>Table of Contents</strong>）的分栏布局，支持代码/短表格防跨页断开、页眉页脚变量芯片、缺图定位提示以及一键 <strong>Quick Export PDF</strong>（下方为 v0.8.0 实机界面截图）。</p>
+<p><img src="/docs/assets/inkiva-export.png" alt="Windows v0.8.0 PDF 导出选项实机截图，展示左侧实时预览与右侧 Page、Style、Theme、Header &#x26; Footer、Table of Contents 五页签及防断页和快速导出控件"></p>
+<h2 id="同目录批量导出">同目录批量导出<a class="anchor" aria-hidden="true" tabindex="-1" href="#同目录批量导出">#</a></h2>
+<p>在导出中心选择 <strong>PDF 文档</strong> 或 <strong>网页 HTML</strong>，并将顶部导出范围切换为 <strong>批量导出</strong>，即可一次导出文件夹内的全部 Markdown 文件：</p>
+<ul>
+<li><strong>源目录</strong>：默认填充当前打开的文件夹，可用「选择文件夹…」更换；扫描仅顶层（不递归），覆盖 <span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>.md</span></span></code></span> / <span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>.markdown</span></span></code></span> 文件并按名称排序。</li>
+<li><strong>选择</strong>：在文件列表中用「全选」/「反选」调整导出范围。</li>
+<li><strong>输出目录</strong>：默认与源目录相同，可用「浏览…」改到其他位置。</li>
+<li><strong>格式</strong>：<strong>PDF</strong>（与单文档导出相同的分页打印管线）或<strong>自包含单文件 HTML</strong>；HTML 导出尊重隐私模式，被拦截的远端图片保持拦截。</li>
+<li><strong>进度与取消</strong>：逐文件顺序导出，展示单文件进度与成功/失败计数；「取消」会停止本次任务并把剩余文件标记为已取消。</li>
+<li><strong>输出文件</strong>：文件名沿用源文件名并做非法字符清洗，重名时自动追加 <span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span> (1)</span></span></code></span>、<span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span> (2)</span></span></code></span> … 后缀，全部原子写入；完成后可「打开输出目录」直达结果。</li>
+</ul>
+<p>查看<a href="/docs/zh-CN/export-themes/" class="link">导出主题</a>和<a href="https://www.inkiva.net/docs/export/" class="link">英文导出说明</a>，或在 <a href="/zh-CN/compare/typora/" class="link">Typora、MarkText 与 Inkiva 对比</a> 与 <a href="/zh-CN/compare/marktext/" class="link">Inkiva vs MarkText 对比</a> 中了解 PDF 分页预览与单文件 HTML 导出的跨编辑器差异。</p>
+<h2 id="word--odttypst-出版级-pdf-与归档打包bl-014bl-073">Word / ODT、Typst 出版级 PDF 与归档打包（<span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>BL-014</span></span></code></span>、<span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>BL-073</span></span></code></span>）<a class="anchor" aria-hidden="true" tabindex="-1" href="#word--odttypst-出版级-pdf-与归档打包bl-014bl-073">#</a></h2>
+<p>在导出中心（<strong>文件 → 导出 → 导出…</strong>）或命令面板（<span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>file.export-file-docx</span></span></code></span>、<span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>file.export-file-odt</span></span></code></span>、<span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>file.export-file-typst-pdf</span></span></code></span>、<span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>file.export-file-portable-zip</span></span></code></span>、<span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>file.export-file-book</span></span></code></span>）中可使用：</p>
+<ul>
+<li><strong>Word / ODT（Pandoc）</strong>：复用本机 <span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>pandoc</span></span></code></span>（读取 <span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>INKIVA_PANDOC</span></span></code></span>），未安装时在面板内直接展示安装引导（无弹窗套弹窗）。</li>
+<li><strong>Typst 出版级 PDF（<span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>BL-073</span></span></code></span>）</strong>：选择 <strong>PDF 文档 → 当前文档 → Typst 出版级</strong>，调用本机 <span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>typst</span></span></code></span> CLI（读取 <span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>INKIVA_TYPST</span></span></code></span>）预览并导出 PDF，缺失时在面板内提示配置。</li>
+<li><strong>归档打包（Portable ZIP / TextBundle / TextPack）</strong>：零依赖打包 Markdown 正文及相对 <span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>.assets</span></span></code></span> 资源，或导出开放标准 <span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>.textbundle</span></span></code></span> / <span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>.textpack</span></span></code></span> 包。</li>
+</ul>
+<h2 id="合并成书pdf--epub-3与单篇-epubbl-064bl-077">合并成书（PDF / EPUB 3）与单篇 EPUB（<span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>BL-064</span></span></code></span>、<span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>BL-077</span></span></code></span>）<a class="anchor" aria-hidden="true" tabindex="-1" href="#合并成书pdf--epub-3与单篇-epubbl-064bl-077">#</a></h2>
+<ul>
+<li><strong>电子书 EPUB 与合并成书（<span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>BL-064</span></span></code></span>）</strong>：在顶部切换至 <strong>合并成书</strong>，按章节顺序合并导出为单一 PDF 或 EPUB 3。未打开文件夹时，选择 <strong>电子书 EPUB</strong> 会自动注入并预选当前文档，直接支持<strong>单篇 EPUB 导出</strong>。</li>
+<li><strong>TextBundle v2 / TextPack（<span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>BL-077</span></span></code></span>）</strong>：导出位于 <strong>归档打包</strong>，导入位于 <strong>文件 → 导入 → 打包文档（TextBundle / TextPack）…</strong>。</li>
+</ul>
+<h2 id="交互式单文件文档演讲-pptx-与-print-tweakerbl-095bl-098bl-108109">交互式单文件文档、演讲 PPTX 与 Print Tweaker（<span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>BL-095</span></span></code></span>、<span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>BL-098</span></span></code></span>、<span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>BL-108</span></span></code></span>–<span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>109</span></span></code></span>）<a class="anchor" aria-hidden="true" tabindex="-1" href="#交互式单文件文档演讲-pptx-与-print-tweakerbl-095bl-098bl-108109">#</a></h2>
+<ul>
+<li>支持导出交互式单文件文档、演讲向 PPTX（复用 <span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>pandoc</span></span></code></span>），并通过 Print Tweaker 与 <span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>&#x3C;!-- audience: ... --></span></span></code></span> 条件交付控制输出。</li>
+</ul>
+<h2 id="发布前体检敏感脱敏与-clean-room-导出bl-099bl-101bl-129">发布前体检、敏感脱敏与 Clean-Room 导出（<span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>BL-099</span></span></code></span>、<span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>BL-101</span></span></code></span>、<span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>BL-129</span></span></code></span>）<a class="anchor" aria-hidden="true" tabindex="-1" href="#发布前体检敏感脱敏与-clean-room-导出bl-099bl-101bl-129">#</a></h2>
+<ul>
+<li>导出前运行 <span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>file.preflight-check</span></span></code></span> 或 <span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>view.style-linter</span></span></code></span> 检查断链、文风与敏感信息，自动剥离图片 EXIF/GPS 并生成 Clean-Room 导出包。</li>
+</ul>
+<h2 id="多平台富文本复制与可选博客草稿插件bl-081">多平台富文本复制与可选博客草稿插件（<span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>BL-081</span></span></code></span>）<a class="anchor" aria-hidden="true" tabindex="-1" href="#多平台富文本复制与可选博客草稿插件bl-081">#</a></h2>
+<ul>
+<li>支持离线多平台富文本复制；可选博客发布插件默认关闭（<span data-rehype-pretty-code-figure=""><code data-language="plaintext" data-theme="github-dark-dimmed github-light" class="inline"><span data-line=""><span>blogPublishPluginEnabled: false</span></span></code></span>），启用后<strong>仅推送草稿</strong>。</li>
+</ul>f:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"docs-shell","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"TechArticle\",\"@id\":\"https://www.inkiva.net/docs/zh-CN/export/#article\",\"headline\":\"导出文档#\",\"description\":\"Inkiva 将全部文档导出统一收敛到导出中心（文件 → 导出 → 导出…）；同时保留 文件 → 导出 → 快速导出 PDF 与 再次导出 直通快捷入口（无需弹窗）。文件 → 打印 直接调用系统原生打印对话框（复用已保存导出参数，不弹导出中心）。\",\"url\":\"https://www.inkiva.net/docs/zh-CN/export/\",\"inLanguage\":\"zh-CN\",\"isPartOf\":{\"@id\":\"https://www.inkiva.net/#website\"},\"author\":{\"@id\":\"https://www.inkiva.net/#organization\"},\"publisher\":{\"@id\":\"https://www.inkiva.net/#organization\"},\"mainEntityOfPage\":{\"@id\":\"https://www.inkiva.net/docs/zh-CN/export/#page\"}},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://www.inkiva.net/docs/zh-CN/export/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Inkiva · 墨映\",\"item\":\"https://www.inkiva.net/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Documentation\",\"item\":\"https://www.inkiva.net/docs/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"导出文档#\",\"item\":\"https://www.inkiva.net/docs/zh-CN/export/\"}]}]}"}}],["$","$L10",null,{"activeTab":"zh","activeHref":"/docs/zh-CN/export/"}],["$","main",null,{"className":"doc-main","children":[["$","$L11",null,{}],["$","article",null,{"className":"doc-article","lang":"zh-CN","children":[["$","nav",null,{"className":"breadcrumb","aria-label":"Breadcrumb","children":[["$","$Lc",null,{"href":"/docs/zh-CN/introduction/","children":"中文使用手册"}],["$","span",null,{"className":"sep","children":"/"}],["$","span",null,{"className":"cur","children":"导出、外观与图片"}],["$","span",null,{"className":"sep","children":"/"}],["$","span",null,{"className":"cur","children":"导出与打印"}]]}],["$","div",null,{"className":"doc-eyebrow","children":"中文使用手册"}],["$","h1",null,{"className":"art-title","children":"导出文档#"}],["$","p",null,{"className":"art-lead","children":"Inkiva 将全部文档导出统一收敛到导出中心（文件 → 导出 → 导出…）；同时保留 文件 → 导出 → 快速导出 PDF 与 再次导出 直通快捷入口（无需弹窗）。文件 → 打印 直接调用系统原生打印对话框（复用已保存导出参数，不弹导出中心）。"}],["$","div",null,{"className":"prose","dangerouslySetInnerHTML":{"__html":"$12"}}],"$L13","$L14"]}]]}],"$L15"]}],["$L16"],"$L17"]}],"p":"$@18","v":null,"s":"$9"}}]]
+a:[["children",{"s":{"n":"slug","t":"c","k":"zh-CN/export","s":[]},"h":131168,"d":{"r":["$","$2","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}],"notFound":[["$","main",null,{"className":"doc-main doc-notfound","children":["$","article",null,{"className":"doc-article","children":[["$","div",null,{"className":"doc-eyebrow","children":"404"}],["$","h1",null,{"className":"art-title","children":"Page not found"}],["$","p",null,{"className":"art-lead","children":["The page you're looking for has moved or never existed. Try the documentation home, or press ",["$","code",null,{"className":"inline","children":"⌘K"}]," to search."]}],["$","p",null,{"children":["$","$Lc",null,{"className":"doc-cta","href":"/docs/introduction/","children":["Back to ","Introduction"]}]}]]}]}],[]]}]]}],"p":"$@d","v":"$e","s":"$9"},"c":"$Qf"}]]
+1:[["children",{"s":"docs","h":262208,"d":{"r":["$","$2","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3244xxouzu09n.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/0sy1g1eblkwcr.js","async":true}]],[["$","div",null,{"className":"bg-fx"}],["$","div",null,{"className":"bg-grid"}],["$","$L5",null,{"children":["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]}]]]}],"p":"$@8","v":null,"s":"$9"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":262160,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1a",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#0b63e5"}]]}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1d",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"导出与打印 · Inkiva Docs"}],["$","meta","1",{"name":"description","content":"PDF、HTML 与打印"}],["$","meta","2",{"name":"application-name","content":"Inkiva · 墨映"}],["$","link","3",{"rel":"author","href":"https://github.com/Bulls1986"}],["$","meta","4",{"name":"author","content":"Bulls1986"}],["$","meta","5",{"name":"keywords","content":"markdown editor,document-first Markdown,CommonMark,GitHub Flavored Markdown,GFM,KaTeX,Mermaid,PlantUML,Electron,macOS,Windows,Apple silicon"}],["$","meta","6",{"name":"creator","content":"Bulls1986"}],["$","link","7",{"rel":"canonical","href":"https://www.inkiva.net/docs/zh-CN/export/"}],["$","link","8",{"rel":"alternate","hrefLang":"en-US","href":"https://www.inkiva.net/docs/export/"}],["$","link","9",{"rel":"alternate","hrefLang":"zh-CN","href":"https://www.inkiva.net/docs/zh-CN/export/"}],["$","meta","10",{"property":"og:title","content":"导出与打印 · Inkiva Docs"}],["$","meta","11",{"property":"og:description","content":"PDF、HTML 与打印"}],["$","meta","12",{"property":"og:url","content":"https://www.inkiva.net/docs/zh-CN/export/"}],["$","meta","13",{"property":"og:site_name","content":"Inkiva · 墨映"}],["$","meta","14",{"property":"og:locale","content":"zh_CN"}],["$","meta","15",{"property":"og:image","content":"https://www.inkiva.net/assets/inkiva-og.png"}],["$","meta","16",{"property":"og:image:width","content":"1200"}],["$","meta","17",{"property":"og:image:height","content":"630"}],["$","meta","18",{"property":"og:image:alt","content":"Inkiva Markdown Editor — document-first WYSIWYG Markdown editing"}],["$","meta","19",{"property":"og:type","content":"article"}],["$","meta","20",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","21",{"name":"twitter:title","content":"导出与打印 · Inkiva Docs"}],["$","meta","22",{"name":"twitter:description","content":"PDF、HTML 与打印"}],["$","meta","23",{"name":"twitter:image","content":"https://www.inkiva.net/assets/inkiva-og.png"}],["$","meta","24",{"name":"twitter:image:alt","content":"Inkiva Markdown Editor — document-first WYSIWYG Markdown editing"}],["$","meta","25",{"name":"twitter:image:width","content":"1200"}],["$","meta","26",{"name":"twitter:image:height","content":"630"}],["$","link","27",{"rel":"icon","href":"/favicon.png"}],["$","$L1e","28",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1f","v":null,"s":"$9"}},"u":"$@20","b":"DtESJe0RyTqk8Zd4AqHJa"}
+21:I[22570,["$3","$4","$b"],"default"]
+22:I[27821,["$3"],"OutletBoundary"]
+13:["$","nav",null,{"className":"pager","aria-label":"Previous / next page","children":[["$","$Lc",null,{"className":"prev","href":"/docs/zh-CN/cli/","children":[["$","span",null,{"className":"dir","children":[["$","svg",null,{"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"2","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":true,"children":["$","path",null,{"d":"M19 12H5M12 5l-7 7 7 7"}]}],"Previous"]}],["$","span",null,{"className":"nm","children":"命令行"}]]}],["$","$Lc",null,{"className":"next","href":"/docs/zh-CN/themes/","children":[["$","span",null,{"className":"dir","children":["Next",["$","svg",null,{"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"2","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":true,"children":["$","path",null,{"d":"M5 12h14M12 5l7 7-7 7"}]}]]}],["$","span",null,{"className":"nm","children":"外观主题"}]]}]]}]
+14:["$","footer",null,{"className":"doc-footer","children":[["$","span",null,{"children":"以 develop 分支为准 · GPL-3.0 开源许可证"}],["$","a",null,{"className":"edit-link","href":"https://github.com/Bulls1986/Inkiva/edit/develop/packages/website/content/docs/zh-CN/export.md","target":"_blank","rel":"noopener noreferrer","children":[["$","svg",null,{"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"2","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":true,"children":[["$","path",null,{"d":"M12 20h9"}],["$","path",null,{"d":"M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4z"}]]}],"在 GitHub 编辑此页面"]}]]}]
+15:["$","$L21",null,{"entries":[{"id":"统一导出中心63-二维模型","text":"统一导出中心（6×3 二维模型）","depth":2},{"id":"pdf-与打印选项","text":"PDF 与打印选项","depth":2},{"id":"pdf-分页预览与保存","text":"PDF 分页预览与保存","depth":2},{"id":"打印保真与防跨页断开","text":"打印保真与防跨页断开","depth":2},{"id":"自动页码","text":"自动页码","depth":2},{"id":"显式分页符","text":"显式分页符","depth":2},{"id":"文档导入与-pandoc-引导","text":"文档导入与 Pandoc 引导","depth":2},{"id":"自包含单文件-html-导出","text":"自包含单文件 HTML 导出","depth":2},{"id":"缺图占位与提示","text":"缺图占位与提示","depth":2},{"id":"远端图片导出提示","text":"远端图片导出提示","depth":2},{"id":"同目录批量导出","text":"同目录批量导出","depth":2},{"id":"word--odttypst-出版级-pdf-与归档打包bl-014bl-073","text":"Word / ODT、Typst 出版级 PDF 与归档打包（BL-014、BL-073）","depth":2},{"id":"合并成书pdf--epub-3与单篇-epubbl-064bl-077","text":"合并成书（PDF / EPUB 3）与单篇 EPUB（BL-064、BL-077）","depth":2},{"id":"交互式单文件文档演讲-pptx-与-print-tweakerbl-095bl-098bl-108109","text":"交互式单文件文档、演讲 PPTX 与 Print Tweaker（BL-095、BL-098、BL-108–109）","depth":2},{"id":"发布前体检敏感脱敏与-clean-room-导出bl-099bl-101bl-129","text":"发布前体检、敏感脱敏与 Clean-Room 导出（BL-099、BL-101、BL-129）","depth":2},{"id":"多平台富文本复制与可选博客草稿插件bl-081","text":"多平台富文本复制与可选博客草稿插件（BL-081）","depth":2}]}]
+16:["$","script","script-0",{"src":"/_next/static/chunks/2pqb8ebiqd0wt.js","async":true}]
+17:["$","$L22",null,{"children":["$","$1d",null,{"name":"Next.MetadataOutlet","children":"$@23"}]}]
+20:true
+9:300
+23:null
+9:C
+d:"$undefined"
+8:"$undefined"
+1f:"$undefined"
+18:"$undefined"
