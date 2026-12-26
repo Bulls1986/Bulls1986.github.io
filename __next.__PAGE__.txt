@@ -1,0 +1,21 @@
+2:"$Sreact.fragment"
+3:"/_next/static/chunks/0k70hjlo--8kd.js"
+4:"/_next/static/chunks/3wq9h41zyvy86.js"
+5:"/_next/static/chunks/2wb56353e_4q9.js"
+6:I[87131,["$3","$4","$5"],"default"]
+7:I[27821,["$3"],"OutletBoundary"]
+8:"$Sreact.suspense"
+c:"ViewportBoundary"
+d:I[27821,["$3"],"$c"]
+e:"MetadataBoundary"
+f:I[27821,["$3"],"$e"]
+10:I[55428,["$3"],"IconMark"]
+b:X
+1:[["children",{"s":"__PAGE__","h":128,"d":{"r":["$","$2","c",{"children":[["$","$L6",null,{}],[["$","script","script-0",{"src":"/_next/static/chunks/3wq9h41zyvy86.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/2wb56353e_4q9.js","async":true}]],["$","$L7",null,{"children":["$","$8",null,{"name":"Next.MetadataOutlet","children":"$@9"}]}]]}],"p":"$@a","v":null,"s":"$b"}}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$Ld",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#0b63e5"}]]}],["$","$Lf",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$8",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Inkiva · 墨映 — Free Open-Source WYSIWYG Markdown Editor"}],["$","meta","1",{"name":"description","content":"Free, open-source WYSIWYG Markdown editor for Windows & macOS: editable split view, zero-vault table/kanban/canvas, sidecar Track Changes, Typst/DOCX/PDF & CLI/MCP."}],["$","meta","2",{"name":"application-name","content":"Inkiva · 墨映"}],["$","link","3",{"rel":"author","href":"https://github.com/Bulls1986"}],["$","meta","4",{"name":"author","content":"Bulls1986"}],["$","meta","5",{"name":"keywords","content":"markdown editor,document-first Markdown,CommonMark,GitHub Flavored Markdown,GFM,KaTeX,Mermaid,PlantUML,Electron,macOS,Windows,Apple silicon"}],["$","meta","6",{"name":"creator","content":"Bulls1986"}],["$","link","7",{"rel":"canonical","href":"https://www.inkiva.net/"}],["$","link","8",{"rel":"alternate","hrefLang":"x-default","href":"https://www.inkiva.net/"}],["$","link","9",{"rel":"alternate","hrefLang":"en-US","href":"https://www.inkiva.net/"}],["$","link","10",{"rel":"alternate","hrefLang":"zh-CN","href":"https://www.inkiva.net/zh-CN/"}],["$","meta","11",{"property":"og:title","content":"Inkiva · 墨映 — Free Open-Source WYSIWYG Markdown Editor"}],["$","meta","12",{"property":"og:description","content":"Free, open-source WYSIWYG Markdown editor for Windows & macOS: editable split view, zero-vault table/kanban/canvas, sidecar Track Changes, Typst/DOCX/PDF & CLI/MCP."}],["$","meta","13",{"property":"og:url","content":"https://www.inkiva.net/"}],["$","meta","14",{"property":"og:site_name","content":"Inkiva · 墨映"}],["$","meta","15",{"property":"og:locale","content":"en_US"}],["$","meta","16",{"property":"og:image","content":"https://www.inkiva.net/assets/inkiva-og.png"}],["$","meta","17",{"property":"og:image:width","content":"1200"}],["$","meta","18",{"property":"og:image:height","content":"630"}],["$","meta","19",{"property":"og:image:alt","content":"Inkiva Markdown Editor — document-first WYSIWYG Markdown editing"}],["$","meta","20",{"property":"og:type","content":"website"}],["$","meta","21",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","22",{"name":"twitter:title","content":"Inkiva · 墨映 — Free Open-Source WYSIWYG Markdown Editor"}],["$","meta","23",{"name":"twitter:description","content":"Free, open-source WYSIWYG Markdown editor for Windows & macOS: editable split view, zero-vault table/kanban/canvas, sidecar Track Changes, Typst/DOCX/PDF & CLI/MCP."}],["$","meta","24",{"name":"twitter:image","content":"https://www.inkiva.net/assets/inkiva-og.png"}],["$","meta","25",{"name":"twitter:image:alt","content":"Inkiva Markdown Editor — document-first WYSIWYG Markdown editing"}],["$","meta","26",{"name":"twitter:image:width","content":"1200"}],["$","meta","27",{"name":"twitter:image:height","content":"630"}],["$","link","28",{"rel":"icon","href":"/favicon.png"}],["$","$L10","29",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@11","v":null,"s":"$b"}},"u":"$@12","b":"nm7RXsa8cUp3zZKqyMWEg"}
+9:null
+12:true
+b:300
+b:C
+11:"$undefined"
+a:"$undefined"
